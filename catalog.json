@@ -1,33 +1,379 @@
 {
-    "version":  1,
-    "models":  [
-                   {
-                       "id":  "fiat-fastback",
-                       "name":  "Fiat Fastback",
-                       "make":  "Fiat",
-                       "match":  [
-                                     "fastback"
-                                 ],
-                       "bodyType":  2,
-                       "file":  "models/fiat-fastback.glb",
-                       "sizeBytes":  3574280,
-                       "sha256":  "6e4fe23ebcdca13df0acbaef6fe135f20d32541a1f7ef633c833b1926238b808",
-                       "credit":  "Modelo trazido por Lucas Veras (branch fix/swift6-refuel-submit). Licença a confirmar."
-                   },
-                   {
-                       "id":  "fiat-uno-mille",
-                       "name":  "Fiat Uno Mille",
-                       "make":  "Fiat",
-                       "match":  [
-                                     "uno",
-                                     "mille",
-                                     "uno way"
-                                 ],
-                       "bodyType":  0,
-                       "file":  "models/fiat-uno-mille.glb",
-                       "sizeBytes":  591416,
-                       "sha256":  "28ac243325668c15935768be9c2538e406453b0066b9cb19c149c9ff193e869a",
-                       "credit":  "\"Fiat Uno 2001\" por B.M.A (sketchfab.com/3d-models/cf685e42e7b54f348f6d5c145f1175dc) - CC BY 4.0. Convertido para GLB, texturas reduzidas, Draco."
-                   }
-               ]
+  "version": 1,
+  "models": [
+    {
+      "id": "fiat-147",
+      "name": "Fiat 147",
+      "make": "Fiat",
+      "match": [
+        "147"
+      ],
+      "bodyType": 0,
+      "file": "models/fiat-147.glb",
+      "sizeBytes": 393092,
+      "sha256": "5e08f31f682ed7f39a11d50e0d3c76fda8d4e7873c57d44a73d84951a62c8e21",
+      "credit": "\"Fiat_147\" por lael.eugenio - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/fiat-147-6c643d284d144dcb8db46ab11285ec0b",
+      "author": "lael.eugenio",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "fiat-fastback",
+      "name": "Fiat Fastback",
+      "make": "Fiat",
+      "match": [
+        "fastback"
+      ],
+      "bodyType": 2,
+      "file": "models/fiat-fastback.glb",
+      "sizeBytes": 3574280,
+      "sha256": "6e4fe23ebcdca13df0acbaef6fe135f20d32541a1f7ef633c833b1926238b808",
+      "credit": "Modelo trazido por Lucas Veras (branch fix/swift6-refuel-submit). Licença a confirmar."
+    },
+    {
+      "id": "fiat-idea",
+      "name": "Fiat Idea",
+      "make": "Fiat",
+      "match": [
+        "idea"
+      ],
+      "bodyType": 0,
+      "file": "models/fiat-idea.glb",
+      "sizeBytes": 166280,
+      "sha256": "786d3ea0f66cde59dad7b13efa96032fa4ac919ff502cac82b1a3408d14fc7b3",
+      "credit": "\"Fiat idea 2005\" por Merc_TV - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/fiat-idea-2005-f93281a96ac44583822d011a31bf8884",
+      "author": "Merc_TV",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "fiat-marea",
+      "name": "Fiat Marea Weekend",
+      "make": "Fiat",
+      "match": [
+        "marea"
+      ],
+      "bodyType": 1,
+      "file": "models/fiat-marea.glb",
+      "sizeBytes": 1176904,
+      "sha256": "f38d6f917da075fecde8c1f85e1a709c536332e53051a70522240b6525fa96dc",
+      "credit": "\"Fiat Marea Weekend 1996-2007\" por Merc_TV - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/fiat-marea-weekend-1996-2007-ba7f8b6a69524683a5fc1f8711bc3413",
+      "author": "Merc_TV",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "fiat-palio",
+      "name": "Fiat Palio",
+      "make": "Fiat",
+      "match": [
+        "palio"
+      ],
+      "bodyType": 0,
+      "file": "models/fiat-palio.glb",
+      "sizeBytes": 240320,
+      "sha256": "237dc14059b65c35df4c305b79553a962f8beec706f2d725dcb475dc2d6e443e",
+      "credit": "\"Fiat Palio 1997\" por Fall0X - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/fiat-palio-1997-8a3e71d4b4234110b59b09ef663e9448",
+      "author": "Fall0X",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "fiat-toro",
+      "name": "Fiat Toro",
+      "make": "Fiat",
+      "match": [
+        "toro"
+      ],
+      "bodyType": 3,
+      "file": "models/fiat-toro.glb",
+      "sizeBytes": 887284,
+      "sha256": "dbc118575ca665395f6660cf31cbc3559aa418a8330d54cfe5aea9dacfe7fa02",
+      "credit": "\"Fiat_toro\" por FreshCanidae1571 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/fiat-toro-824ea9935afc44d0bbf23b911b4dc6f9",
+      "author": "FreshCanidae1571",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "fiat-uno-mille",
+      "name": "Fiat Uno Mille",
+      "make": "Fiat",
+      "match": [
+        "uno",
+        "mille",
+        "uno way"
+      ],
+      "bodyType": 0,
+      "file": "models/fiat-uno-mille.glb",
+      "sizeBytes": 591416,
+      "sha256": "28ac243325668c15935768be9c2538e406453b0066b9cb19c149c9ff193e869a",
+      "credit": "\"Fiat Uno 2001\" por B.M.A (sketchfab.com/3d-models/cf685e42e7b54f348f6d5c145f1175dc) - CC BY 4.0. Convertido para GLB, texturas reduzidas, Draco.",
+      "source": "https://sketchfab.com/3d-models/cf685e42e7b54f348f6d5c145f1175dc",
+      "author": "B.M.A",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+      "origName": "Fiat Uno 2001"
+    },
+    {
+      "id": "ford-ranger",
+      "name": "Ford Ranger",
+      "make": "Ford",
+      "match": [
+        "ranger"
+      ],
+      "bodyType": 3,
+      "file": "models/ford-ranger.glb",
+      "sizeBytes": 1110276,
+      "sha256": "dfe334f3e60da93f28dec00d92e775eca56e49544f23916a7ee6ed2df63ed225",
+      "credit": "\"Ford Ranger Offroad\" por CursedCrown - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/ford-ranger-offroad-7c94a52bf2f14060bd054f51f7b06d19",
+      "author": "CursedCrown",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hyundai-creta",
+      "name": "Hyundai Creta",
+      "make": "Hyundai",
+      "match": [
+        "creta"
+      ],
+      "bodyType": 2,
+      "file": "models/hyundai-creta.glb",
+      "sizeBytes": 1922656,
+      "sha256": "9895e92bd36d30b21cf442bb179a898f0a1c37aa2251332cda8ce658b291cf54",
+      "credit": "\"2023 Hyundai Creta\" por 007 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2023-hyundai-creta-995cd59ae58b4527b079dc4bf8a36049",
+      "author": "007",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "jeep-compass",
+      "name": "Jeep Compass",
+      "make": "Jeep",
+      "match": [
+        "compass"
+      ],
+      "bodyType": 2,
+      "file": "models/jeep-compass.glb",
+      "sizeBytes": 1193552,
+      "sha256": "7d834363d92f406d723d467a4cb792c561b20e69b979eda29c58d1f60afcafca",
+      "credit": "\"Jeep Compass 2022 Lowpoly\" por Davidson - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/jeep-compass-2022-lowpoly-e4087350c4d84d8391de09b405c96488",
+      "author": "Davidson",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "jeep-renegade",
+      "name": "Jeep Renegade",
+      "make": "Jeep",
+      "match": [
+        "renegade"
+      ],
+      "bodyType": 2,
+      "file": "models/jeep-renegade.glb",
+      "sizeBytes": 1859320,
+      "sha256": "28aa5670de08847fa685172a6d5808f0f57b869a26f19b51e04cf79701dc1bb6",
+      "credit": "\"2021 Jeep Renegade\" por tonielpro520 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2021-jeep-renegade-9cc773cb7f6e4f10893ea460aa11654b",
+      "author": "tonielpro520",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "nissan-versa",
+      "name": "Nissan Versa",
+      "make": "Nissan",
+      "match": [
+        "versa"
+      ],
+      "bodyType": 1,
+      "file": "models/nissan-versa.glb",
+      "sizeBytes": 287188,
+      "sha256": "cf9a877bf3e46706f834c7606c0ac31e5c9391e4c7bfd6845b7953bd32e3cf9f",
+      "credit": "\"[FREE] Nissan Versa 1.8 SL 2010\" por Velrifea - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/free-nissan-versa-18-sl-2010-3745e5e9b3ef4bacb1a9476b5f15c2c6",
+      "author": "Velrifea",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "renault-duster",
+      "name": "Renault Duster",
+      "make": "Renault",
+      "match": [
+        "duster"
+      ],
+      "bodyType": 2,
+      "file": "models/renault-duster.glb",
+      "sizeBytes": 184796,
+      "sha256": "9080338029b994f766190925e1f6691bbe98d7028f7fd8b28abbae98732ef739",
+      "credit": "\"2011 Dacia (Renault) Duster\" por razor24 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2011-dacia-renault-duster-30bc2e09de66426bb67be72c95fa2476",
+      "author": "razor24",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "renault-kwid",
+      "name": "Renault Kwid",
+      "make": "Renault",
+      "match": [
+        "kwid"
+      ],
+      "bodyType": 0,
+      "file": "models/renault-kwid.glb",
+      "sizeBytes": 88128,
+      "sha256": "cfa77bb8d39cb7624ef3e353de833cae100e0e213dd4b634f6e5df87b21fc1e9",
+      "credit": "\"RENAULT KWID\" por rmihir560 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/renault-kwid-e063dedda830453483bb92288acd9033",
+      "author": "rmihir560",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "renault-logan",
+      "name": "Renault Logan",
+      "make": "Renault",
+      "match": [
+        "logan"
+      ],
+      "bodyType": 1,
+      "file": "models/renault-logan.glb",
+      "sizeBytes": 2071228,
+      "sha256": "16e34b72e6eacdd5f000b180b31b5b18a455665d3eae203c01900bb4f5b14492",
+      "credit": "\"Renault Logan 2004\" por Denis Petrushin - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/renault-logan-2004-e4f9463f6e004b90bb977d12f6375b9c",
+      "author": "Denis Petrushin",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "vw-fox",
+      "name": "VW Fox",
+      "make": "Volkswagen",
+      "match": [
+        "fox"
+      ],
+      "bodyType": 0,
+      "file": "models/vw-fox.glb",
+      "sizeBytes": 1350828,
+      "sha256": "8468c228cb86a11f8468395b131a01729dbdb4ca6050878668e020053b6d71f9",
+      "credit": "\"2004 Volkswagen Fox\" por tonielpro520 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2004-volkswagen-fox-2673fe0f4af14326abbdb5b8d704b4e7",
+      "author": "tonielpro520",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "vw-fusca",
+      "name": "VW Fusca",
+      "make": "Volkswagen",
+      "match": [
+        "fusca",
+        "beetle"
+      ],
+      "bodyType": 0,
+      "file": "models/vw-fusca.glb",
+      "sizeBytes": 530676,
+      "sha256": "e20e2ccbd8168238dbe9ab95440f9d33c6bd9c7b11fd6da637c6cc506ad4d8d7",
+      "credit": "\"1963 Volkswagen Beetle\" por aleksey.matveenko - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/1963-volkswagen-beetle-f03e5ba5e81b4562958645fe27565f3a",
+      "author": "aleksey.matveenko",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "vw-gol-g4",
+      "name": "VW Gol G4",
+      "make": "Volkswagen",
+      "match": [
+        "gol"
+      ],
+      "bodyType": 0,
+      "file": "models/vw-gol-g4.glb",
+      "sizeBytes": 766840,
+      "sha256": "0900553b6ac9499dd668133eb7ded396d4e94c738ebecbca7a2e59bf9e59a6e3",
+      "credit": "\"2008 Volkswagen Gol G4 Trend\" por Nickzin.X7 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2008-volkswagen-gol-g4-trend-cc47a6a1c2da485bba7c061ab0d5a5c7",
+      "author": "Nickzin.X7",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "vw-kombi",
+      "name": "VW Kombi",
+      "make": "Volkswagen",
+      "match": [
+        "kombi"
+      ],
+      "bodyType": 2,
+      "file": "models/vw-kombi.glb",
+      "sizeBytes": 61428,
+      "sha256": "2bd14ea6462b6e4cbafa74d6f9c65c06698206464b83649ab218b7a5b0b6485c",
+      "credit": "\"VW Kombi 1969 LowPoly\" por Scuderia Morello - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/vw-kombi-1969-lowpoly-f6a7b54ec6d24d8e95992f68be6c930c",
+      "author": "Scuderia Morello",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "vw-polo",
+      "name": "VW Polo",
+      "make": "Volkswagen",
+      "match": [
+        "polo"
+      ],
+      "bodyType": 0,
+      "file": "models/vw-polo.glb",
+      "sizeBytes": 2068808,
+      "sha256": "e814e28c3227a6ad37460d2fda9d70a7a655d55af550fbdbaf9af77d757a81e4",
+      "credit": "\"2016 Volkswagen Polo\" por BHP3D - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2016-volkswagen-polo-bab77902c638427bb85e68b6762a481f",
+      "author": "BHP3D",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "vw-saveiro",
+      "name": "VW Saveiro",
+      "make": "Volkswagen",
+      "match": [
+        "saveiro"
+      ],
+      "bodyType": 3,
+      "file": "models/vw-saveiro.glb",
+      "sizeBytes": 4885916,
+      "sha256": "4c6daf4768f72d6b2fda015e0406492bbf2d5278036618aa8dea2bf59f737117",
+      "credit": "\"Volkswagen Saveiro\" por Mona x Supercars - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/volkswagen-saveiro-2830cd9a0fab4d7db1102ca5b3d96580",
+      "author": "Mona x Supercars",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "vw-voyage",
+      "name": "VW Voyage",
+      "make": "Volkswagen",
+      "match": [
+        "voyage"
+      ],
+      "bodyType": 1,
+      "file": "models/vw-voyage.glb",
+      "sizeBytes": 1133964,
+      "sha256": "31e55ee8403548718475287d1bafb3562a3a0bbf8dbe6a3dedc98a05222b133d",
+      "credit": "\"Voyage GL 1.8\" por lael.eugenio - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/voyage-gl-18-d5527fb1aff24ba0bc785370ffb14fba",
+      "author": "lael.eugenio",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
 }
