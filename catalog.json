@@ -2,6 +2,584 @@
   "version": 1,
   "models": [
     {
+      "id": "astonmartin-db11",
+      "name": "Aston Martin DB11",
+      "make": "Aston Martin",
+      "match": [
+        "db11"
+      ],
+      "bodyType": 1,
+      "file": "models/astonmartin-db11.glb",
+      "sizeBytes": 875280,
+      "sha256": "c00235b5e7a5f62147036be1d91e2a764fc58dbfeaa9c9b6430354bda689d1e4",
+      "credit": "\"Aston Martin db11\" por Black Snow - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/aston-martin-db11-0ce56f01b1ff40b3a4e36bc56873dbc7",
+      "author": "Black Snow",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "astonmartin-db9",
+      "name": "Aston Martin DB9",
+      "make": "Aston Martin",
+      "match": [
+        "db9"
+      ],
+      "bodyType": 1,
+      "file": "models/astonmartin-db9.glb",
+      "sizeBytes": 1509880,
+      "sha256": "03e6302d57ca5def397fe2df252f5c295b46e7b8b02fc378e21d358fd4ac4d10",
+      "credit": "\"2005 Aston Martin DB9 Coupe\" por OUTPISTON - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2005-aston-martin-db9-coupe-d976f1b69cca4f14a0d2c77156c1e71c",
+      "author": "OUTPISTON",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "astonmartin-dbs",
+      "name": "Aston Martin DBS",
+      "make": "Aston Martin",
+      "match": [
+        "dbs"
+      ],
+      "bodyType": 1,
+      "file": "models/astonmartin-dbs.glb",
+      "sizeBytes": 2560976,
+      "sha256": "8eeffbeda4a1292855e99ba0993e76a617d17061f17430cabddc3022d1703748",
+      "credit": "\"2020 Aston Martin DBS GT Zagato | www.vecarz.com\" por vecarz - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2020-aston-martin-dbs-gt-zagato-wwwvecarzcom-7fe14e7e14dd49bd877caf919d396f31",
+      "author": "vecarz",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "astonmartin-dbx",
+      "name": "Aston Martin DBX",
+      "make": "Aston Martin",
+      "match": [
+        "dbx"
+      ],
+      "bodyType": 2,
+      "file": "models/astonmartin-dbx.glb",
+      "sizeBytes": 1387652,
+      "sha256": "fa313891beabd4c2cdf229f1ed61e7e1c808b5c4bd3558e954dca9d453ba7552",
+      "credit": "\"2021 Aston Martin DBX\" por DisneyCars - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2021-aston-martin-dbx-c248abdb91644b649847d860876bdd28",
+      "author": "DisneyCars",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "astonmartin-vantage",
+      "name": "Aston Martin Vantage",
+      "make": "Aston Martin",
+      "match": [
+        "vantage"
+      ],
+      "bodyType": 1,
+      "file": "models/astonmartin-vantage.glb",
+      "sizeBytes": 1204268,
+      "sha256": "1e90dfdce1a61393f6f0992396c7e3f01b2f4b5bc423e3c911b88e09fcf555be",
+      "credit": "\"Aston Martin Vantage Roadster | www.vecarz.com\" por vecarz - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/aston-martin-vantage-roadster-wwwvecarzcom-dbdd5aadc1d64df289f65fc0f6da3c07",
+      "author": "vecarz",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "audi-a3",
+      "name": "Audi A3",
+      "make": "Audi",
+      "match": [
+        "a3"
+      ],
+      "bodyType": 0,
+      "file": "models/audi-a3.glb",
+      "sizeBytes": 396228,
+      "sha256": "00032b0368acb8b2741f6edcc7cf2987fb5de19aa5dc8a10bfd327ed2d8b5cb5",
+      "credit": "\"2009 Audi A3 2.0T\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2009-audi-a3-20t-b0eb581f30b941b3a2278194489c5374",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "audi-a4",
+      "name": "Audi A4",
+      "make": "Audi",
+      "match": [
+        "a4"
+      ],
+      "bodyType": 1,
+      "file": "models/audi-a4.glb",
+      "sizeBytes": 479320,
+      "sha256": "042ec549be29ebda067009aa7c1ac7bcba74719bd4cb99b13c8c6d2df76f0b8a",
+      "credit": "\"2005 Audi A4 3.2 FSI quattro\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2005-audi-a4-32-fsi-quattro-fd2e6813f8224d58b104dfbfc1ab3173",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "audi-a5",
+      "name": "Audi A5",
+      "make": "Audi",
+      "match": [
+        "a5"
+      ],
+      "bodyType": 1,
+      "file": "models/audi-a5.glb",
+      "sizeBytes": 4644196,
+      "sha256": "96c22859f87fd8c91b8f54f354048859b3739a2d7f1a947f9d5454de6abee0d8",
+      "credit": "\"Audi A5 Sportback S Line - 2021\" por Unn Tech - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/audi-a5-sportback-s-line-2021-aa9b8d495d324fa1adfe6eab519e21a9",
+      "author": "Unn Tech",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "audi-a6",
+      "name": "Audi A6",
+      "make": "Audi",
+      "match": [
+        "a6"
+      ],
+      "bodyType": 1,
+      "file": "models/audi-a6.glb",
+      "sizeBytes": 972092,
+      "sha256": "ca25a5d30b8c0d308a9dfb9cf9257b7b63fc375053251b4a93048db793a54171",
+      "credit": "\"Audi A6 55 TFSI Quattro (C8)\" por Mona x Supercars - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/audi-a6-55-tfsi-quattro-c8-04925f2cea0c4090a58d13d88e3f16d9",
+      "author": "Mona x Supercars",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "audi-q3",
+      "name": "Audi Q3",
+      "make": "Audi",
+      "match": [
+        "q3"
+      ],
+      "bodyType": 2,
+      "file": "models/audi-q3.glb",
+      "sizeBytes": 2998680,
+      "sha256": "27ae147254c3f95174c5151c7b558504287cd177d75c8efb685d30c73fabc23a",
+      "credit": "\"2023 Audi Q3 40 TFSI\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2023-audi-q3-40-tfsi-97dccbc18cfb4f1e973fc75e278c6f66",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "audi-q5",
+      "name": "Audi Q5",
+      "make": "Audi",
+      "match": [
+        "q5"
+      ],
+      "bodyType": 2,
+      "file": "models/audi-q5.glb",
+      "sizeBytes": 2475516,
+      "sha256": "127af7a4a4e21ce0f02710127275107544bacdff1fdfaa04c90402aada607bc1",
+      "credit": "\"2023 Audi Q5 quattro S line Premium Plus 45 TFSI\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2023-audi-q5-quattro-s-line-premium-plus-45-tfsi-60fea790b21c48bcb379be2a6d2c1f81",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "audi-q7",
+      "name": "Audi Q7",
+      "make": "Audi",
+      "match": [
+        "q7"
+      ],
+      "bodyType": 2,
+      "file": "models/audi-q7.glb",
+      "sizeBytes": 429972,
+      "sha256": "82df385955b521e3a6356225045455383ba2e5af143f93f2c5ebe75847e55980",
+      "credit": "\"2009 Audi Q7 V12 TDI\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2009-audi-q7-v12-tdi-fb78f278a774418ebb3cc53a995adddc",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "audi-r8",
+      "name": "Audi R8",
+      "make": "Audi",
+      "match": [
+        "r8"
+      ],
+      "bodyType": 1,
+      "file": "models/audi-r8.glb",
+      "sizeBytes": 983036,
+      "sha256": "0e23a706690ed7369bf85e41ba07f797aa6795b61d353b364fe4ea5f4cbba906",
+      "credit": "\"Audi R8\" por wallon - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/audi-r8-e17e438f076f4427a58d93aa779edaed",
+      "author": "wallon",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "audi-rs6",
+      "name": "Audi RS6",
+      "make": "Audi",
+      "match": [
+        "rs6"
+      ],
+      "bodyType": 1,
+      "file": "models/audi-rs6.glb",
+      "sizeBytes": 1854272,
+      "sha256": "e7763e00f00e642e0a93358bc254eb3e1645418b12d3b7973af20ca43796dd82",
+      "credit": "\"2020 Audi RS6 Avant\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2020-audi-rs6-avant-980dbda2cbbb4bae8decaed2fa80aa0c",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "audi-tt",
+      "name": "Audi TT",
+      "make": "Audi",
+      "match": [
+        "tt"
+      ],
+      "bodyType": 0,
+      "file": "models/audi-tt.glb",
+      "sizeBytes": 1785000,
+      "sha256": "ae60ce28bd6f630cd3ffa1698a79b797a80b42373eb438399cc99028ee49da7d",
+      "credit": "\"2023 Audi TT RS Iconic Edition\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2023-audi-tt-rs-iconic-edition-025d11be16154a33afd60b39e104183c",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "bentley-bentayga",
+      "name": "Bentley Bentayga",
+      "make": "Bentley",
+      "match": [
+        "bentayga"
+      ],
+      "bodyType": 2,
+      "file": "models/bentley-bentayga.glb",
+      "sizeBytes": 2259096,
+      "sha256": "8d7675e248eff401bc23f16c3394f336e71af8f224b1132a2f3a215d5eadbb22",
+      "credit": "\"2018 Bentley Bentayga V8\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2018-bentley-bentayga-v8-a55c070fb65d46cf9f5e13e11502500e",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "bentley-continental-gt",
+      "name": "Bentley Continental GT",
+      "make": "Bentley",
+      "match": [
+        "continental gt"
+      ],
+      "bodyType": 1,
+      "file": "models/bentley-continental-gt.glb",
+      "sizeBytes": 1943972,
+      "sha256": "88e96a6049eb82e5f4015414f80cf8a8eafc36d0617d16e4c5bc53d68f24afd8",
+      "credit": "\"2022 Bentley Continental GT Speed\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2022-bentley-continental-gt-speed-950dfe70cd5b4f9ab4c1c13a2693d2a5",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "bentley-flying-spur",
+      "name": "Bentley Flying Spur",
+      "make": "Bentley",
+      "match": [
+        "flying spur"
+      ],
+      "bodyType": 1,
+      "file": "models/bentley-flying-spur.glb",
+      "sizeBytes": 2789420,
+      "sha256": "0662b6b090b3a6a5efd88b1c7a35e0879743768feba8e1dba2bce4295a3d89a1",
+      "credit": "\"Bentley Flying Spur Photorealistic 3D Car Model.\" por sherif shawky - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/bentley-flying-spur-photorealistic-3d-car-model-4ffd6babcc5c4963b9cee2471f8b527b",
+      "author": "sherif shawky",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "bmw-i3",
+      "name": "BMW i3",
+      "make": "BMW",
+      "match": [
+        "i3"
+      ],
+      "bodyType": 0,
+      "file": "models/bmw-i3.glb",
+      "sizeBytes": 1014612,
+      "sha256": "5d06dc866908fc67b12f0238e7506072460876013c82a5a6050b4d2cb40338ac",
+      "credit": "\"2017 BMW i3\" por tonielpro520 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2017-bmw-i3-983e461b3e5b4f078c4e71d5d293b09a",
+      "author": "tonielpro520",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "bmw-m3",
+      "name": "BMW M3",
+      "make": "BMW",
+      "match": [
+        "m3"
+      ],
+      "bodyType": 1,
+      "file": "models/bmw-m3.glb",
+      "sizeBytes": 1440912,
+      "sha256": "183397b9719d8c357d1dfb9964e1fe3a8e929401a33c8da54c995548a93d4ce0",
+      "credit": "\"[FREE] BMW M3 E30\" por Martin Trafas - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/free-bmw-m3-e30-ac3c7013434e403e8faff87948caf422",
+      "author": "Martin Trafas",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "bmw-m4",
+      "name": "BMW M4",
+      "make": "BMW",
+      "match": [
+        "m4"
+      ],
+      "bodyType": 1,
+      "file": "models/bmw-m4.glb",
+      "sizeBytes": 1648788,
+      "sha256": "993a93f14edfbe86753b232debc46f9ccbc6ef3caf395ac85618da63cc20779d",
+      "credit": "\"BMW M4 f82\" por Black Snow - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/bmw-m4-f82-8e87379f40fd40dcac0a751e22c1a188",
+      "author": "Black Snow",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "bmw-serie-1",
+      "name": "BMW Série 1",
+      "make": "BMW",
+      "match": [
+        "série 1"
+      ],
+      "bodyType": 0,
+      "file": "models/bmw-serie-1.glb",
+      "sizeBytes": 600220,
+      "sha256": "402062f03a21cbed48f52169d0a44c6bde9edceca84f78b2801acc5f13a5a596",
+      "credit": "\"2009 BMW 1-series 128i Coupe\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2009-bmw-1-series-128i-coupe-f474a256fd7b4b6ea60b1fdcdd8a933d",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "bmw-serie-3",
+      "name": "BMW Série 3",
+      "make": "BMW",
+      "match": [
+        "série 3"
+      ],
+      "bodyType": 1,
+      "file": "models/bmw-serie-3.glb",
+      "sizeBytes": 994216,
+      "sha256": "e6569f25b43c156942bb97dc6b59fb78e079b503d1a19e2e92fc30ece1e926bc",
+      "credit": "\"BMW 3 Series touring (E46) 2001\" por Luquita - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/bmw-3-series-touring-e46-2001-478330312c3d46fd94999c3133ce0366",
+      "author": "Luquita",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "bmw-serie-5",
+      "name": "BMW Série 5",
+      "make": "BMW",
+      "match": [
+        "série 5"
+      ],
+      "bodyType": 1,
+      "file": "models/bmw-serie-5.glb",
+      "sizeBytes": 485868,
+      "sha256": "f93c7bfef5be76f049033d9af15545548498f0e1f21cd75fd44369a86b76c257",
+      "credit": "\"2014 BMW 5-Series Gran Turismo\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2014-bmw-5-series-gran-turismo-124325f980584b10b147c4aec85f9b0a",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "bmw-x1",
+      "name": "BMW X1",
+      "make": "BMW",
+      "match": [
+        "x1"
+      ],
+      "bodyType": 2,
+      "file": "models/bmw-x1.glb",
+      "sizeBytes": 1349644,
+      "sha256": "d149ceea600cd52ef034be0362beba58938447328ef600490806078c1daccca7",
+      "credit": "\"2020 BMW X1 xDrive 18d\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2020-bmw-x1-xdrive-18d-4ca3a2247af44e51919074565ed93486",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "bmw-x3",
+      "name": "BMW X3",
+      "make": "BMW",
+      "match": [
+        "x3"
+      ],
+      "bodyType": 2,
+      "file": "models/bmw-x3.glb",
+      "sizeBytes": 2166048,
+      "sha256": "4378ebd5a3f5c0727877dc681b4724884e2f29b11185445c18762f8f98c34125",
+      "credit": "\"BMW X3 M40i\" por Outlaw Games™ - CC Attribution-NonCommercial",
+      "source": "https://sketchfab.com/3d-models/bmw-x3-m40i-3e916a0f038a4f46a9d16f3f69c5ebaf",
+      "author": "Outlaw Games™",
+      "license": "CC Attribution-NonCommercial",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "bmw-x5",
+      "name": "BMW X5",
+      "make": "BMW",
+      "match": [
+        "x5"
+      ],
+      "bodyType": 2,
+      "file": "models/bmw-x5.glb",
+      "sizeBytes": 2146800,
+      "sha256": "1f1e03958c22bc2476f8925dcd1fe64c8059ff80cc6f63741c98615c6471849f",
+      "credit": "\"2024 Bmw X5 xDrive40i\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2024-bmw-x5-xdrive40i-b453ba441ff04f9290955d09c3d46b9f",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "bmw-x6",
+      "name": "BMW X6",
+      "make": "BMW",
+      "match": [
+        "x6"
+      ],
+      "bodyType": 2,
+      "file": "models/bmw-x6.glb",
+      "sizeBytes": 977320,
+      "sha256": "0f9579825bb3b844cc2c823a1a09e48a5b313878f2468970bfc4b9f64067808f",
+      "credit": "\"2016 BMW X6 M\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2016-bmw-x6-m-9cba50132a864bd79bfab48bd631574d",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "bmw-z4",
+      "name": "BMW Z4",
+      "make": "BMW",
+      "match": [
+        "z4"
+      ],
+      "bodyType": 1,
+      "file": "models/bmw-z4.glb",
+      "sizeBytes": 2148380,
+      "sha256": "93f2095b3b9d1fd8f23f86c852222957a21d89ab896537cc48a9133608d96417",
+      "credit": "\"2019 BMW Z4 M40i\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2019-bmw-z4-m40i-c6178ca22425467080939e29e1b42f8c",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "byd-atto-3",
+      "name": "BYD Atto 3",
+      "make": "BYD",
+      "match": [
+        "atto 3"
+      ],
+      "bodyType": 2,
+      "file": "models/byd-atto-3.glb",
+      "sizeBytes": 2428116,
+      "sha256": "f82dbfda9da623359eff4efb87e7b66bbf6d44d3e2b0a2fd6c59c8c286080527",
+      "credit": "\"2024 BYD Atto 3\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2024-byd-atto-3-f7ef899186d445d48e4781ddfc84fddc",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "byd-dolphin",
+      "name": "BYD Dolphin",
+      "make": "BYD",
+      "match": [
+        "dolphin"
+      ],
+      "bodyType": 0,
+      "file": "models/byd-dolphin.glb",
+      "sizeBytes": 2126940,
+      "sha256": "b4953260c59249b2f33d54bbf4ac69fd69c1344e860879eae6535b99663416e0",
+      "credit": "\"2021 BYD Dolphin EV\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2021-byd-dolphin-ev-26f256d635b94104adf9dcd6b414d097",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "byd-han",
+      "name": "BYD Han",
+      "make": "BYD",
+      "match": [
+        "han"
+      ],
+      "bodyType": 1,
+      "file": "models/byd-han.glb",
+      "sizeBytes": 2086424,
+      "sha256": "5fa09d1f22cb0a06bbd0fb62917ed96e5e34b783ab3e7e25794981356105b45e",
+      "credit": "\"2023 BYD Han DM-p\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2023-byd-han-dm-p-262fad42369a4a9c8c3371b7dfbc922f",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "byd-seal",
+      "name": "BYD Seal",
+      "make": "BYD",
+      "match": [
+        "seal"
+      ],
+      "bodyType": 1,
+      "file": "models/byd-seal.glb",
+      "sizeBytes": 2469880,
+      "sha256": "69ffb7ede60cacb578926b39ba5dc075ea3b13420a5a87de1254bd774b54a60d",
+      "credit": "\"2024 BYD Seal\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2024-byd-seal-2e82d2aaaa3d47debf39b1160d3fe376",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "byd-song",
+      "name": "BYD Song",
+      "make": "BYD",
+      "match": [
+        "song"
+      ],
+      "bodyType": 2,
+      "file": "models/byd-song.glb",
+      "sizeBytes": 2709900,
+      "sha256": "d11d79ea45b6d64a686c0330fe92209ea61b1776797cf9f585d0504d5f764789",
+      "credit": "\"2022 BYD Song Plus EV\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2022-byd-song-plus-ev-dbc8a20d557042c5be32dd60bf470ae1",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
       "id": "gm-astra",
       "name": "Chevrolet Astra",
       "make": "Chevrolet",
@@ -17,6 +595,57 @@
       "author": "Merc_TV",
       "license": "CC Attribution",
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gm-blazer",
+      "name": "Chevrolet Blazer",
+      "make": "Chevrolet",
+      "match": [
+        "blazer"
+      ],
+      "bodyType": 2,
+      "file": "models/gm-blazer.glb",
+      "sizeBytes": 1131792,
+      "sha256": "0e0c094431ba644531216f946bc11a1dbefed0cb029f92b3b2412908704e028f",
+      "credit": "\"2019 Chevrolet Blazer Premier\" por Ddiaz Design - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2019-chevrolet-blazer-premier-1d47b347a3a7455eb3e0b5167fa96959",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gm-camaro",
+      "name": "Chevrolet Camaro",
+      "make": "Chevrolet",
+      "match": [
+        "camaro"
+      ],
+      "bodyType": 1,
+      "file": "models/gm-camaro.glb",
+      "sizeBytes": 762272,
+      "sha256": "c9a8af57d6d4a6a7ea6f7eb65b60358e420d945123912a8d3c6d2a87fcc3f056",
+      "credit": "\"Chevrolet Camaro ZL1\" por Outlaw Games™ - CC Attribution-NonCommercial",
+      "source": "https://sketchfab.com/3d-models/chevrolet-camaro-zl1-4b58ae26e90f4d3fad00a40a93dcbbea",
+      "author": "Outlaw Games™",
+      "license": "CC Attribution-NonCommercial",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "gm-captiva",
+      "name": "Chevrolet Captiva",
+      "make": "Chevrolet",
+      "match": [
+        "captiva"
+      ],
+      "bodyType": 2,
+      "file": "models/gm-captiva.glb",
+      "sizeBytes": 3906820,
+      "sha256": "b990a85fbb860993c9d74667dc15aa87c443c20dbc25cc6a3500a60d3d61aff4",
+      "credit": "\"2024 Chevrolet Captiva Premier XL\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2024-chevrolet-captiva-premier-xl-e951a6fb3c8640cf9090cb7974d080ad",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
       "id": "gm-celta",
@@ -53,6 +682,23 @@
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
     {
+      "id": "gm-cobalt",
+      "name": "Chevrolet Cobalt",
+      "make": "Chevrolet",
+      "match": [
+        "cobalt"
+      ],
+      "bodyType": 1,
+      "file": "models/gm-cobalt.glb",
+      "sizeBytes": 366472,
+      "sha256": "10ad154982204489b6c86ff51e5cae802f936cad9ccf4fd136ead9015dcd671f",
+      "credit": "\"2006 Chevrolet Cobalt LT\" por Ddiaz Design - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2006-chevrolet-cobalt-lt-dc989b786f3449e595cfa1f4d4b39b49",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
       "id": "gm-corsa",
       "name": "Chevrolet Corsa Sedan",
       "make": "Chevrolet",
@@ -70,6 +716,40 @@
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
     {
+      "id": "gm-cruze",
+      "name": "Chevrolet Cruze",
+      "make": "Chevrolet",
+      "match": [
+        "cruze"
+      ],
+      "bodyType": 1,
+      "file": "models/gm-cruze.glb",
+      "sizeBytes": 1331060,
+      "sha256": "639189db4b83e94dbeb5ab1c3c923c02178b2dab7adec31b92e2876e9276c3d5",
+      "credit": "\"2017 Chevrolet Cruze LTZ\" por Ddiaz Design - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2017-chevrolet-cruze-ltz-235872def34f43198c9c2e98ca439109",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gm-equinox",
+      "name": "Chevrolet Equinox",
+      "make": "Chevrolet",
+      "match": [
+        "equinox"
+      ],
+      "bodyType": 2,
+      "file": "models/gm-equinox.glb",
+      "sizeBytes": 2495080,
+      "sha256": "9e82e1c51bee14219c8e9a2c60693a851aba038fbfdb251014d6ede0e77f02ed",
+      "credit": "\"2018 Chevrolet Equinox Premier\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2018-chevrolet-equinox-premier-ffb97bdc35e44ce6a03cebc1eef7d025",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
       "id": "gm-kadett",
       "name": "Chevrolet Kadett",
       "make": "Chevrolet",
@@ -83,6 +763,23 @@
       "credit": "\"CHEVROLET KADETT BRASILEIRO\" por denermahlke - CC Attribution",
       "source": "https://sketchfab.com/3d-models/chevrolet-kadett-brasileiro-e551d92e5dd146cbb9a89a1237e88763",
       "author": "denermahlke",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gm-montana",
+      "name": "Chevrolet Montana",
+      "make": "Chevrolet",
+      "match": [
+        "montana"
+      ],
+      "bodyType": 3,
+      "file": "models/gm-montana.glb",
+      "sizeBytes": 1307156,
+      "sha256": "4d4bf696d44d991ff27adaf6934b0e7acce4ab445461032785441a0beda9e591",
+      "credit": "\"CHEVROLET MONTANA 2023\" por GARAGISTA - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/chevrolet-montana-2023-00a552a0fd534ea1b0d28cff3f84845d",
+      "author": "GARAGISTA",
       "license": "CC Attribution",
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
@@ -156,6 +853,40 @@
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
     {
+      "id": "gm-tracker",
+      "name": "Chevrolet Tracker",
+      "make": "Chevrolet",
+      "match": [
+        "tracker"
+      ],
+      "bodyType": 2,
+      "file": "models/gm-tracker.glb",
+      "sizeBytes": 2616108,
+      "sha256": "ce69bb1e38ab19c33f3d0fe453c089e4cc3ea6b298c4ac0a5c55e5d7e27784b3",
+      "credit": "\"2022 Chevrolet Tracker RS 335T\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2022-chevrolet-tracker-rs-335t-43e7378889b34e9cabf23e6f386d4b87",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "gm-vectra",
+      "name": "Chevrolet Vectra",
+      "make": "Chevrolet",
+      "match": [
+        "vectra"
+      ],
+      "bodyType": 1,
+      "file": "models/gm-vectra.glb",
+      "sizeBytes": 739568,
+      "sha256": "5a5d4319705a8a27a463f329864ffbb4348f4035b2bf91adf3750f8d28486b5d",
+      "credit": "\"Vectra GT-X\" por akyolefe319 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/vectra-gt-x-95949142e90d4367be4ce952247d612f",
+      "author": "akyolefe319",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
       "id": "citroen-c3",
       "name": "Citroën C3",
       "make": "Citroën",
@@ -186,6 +917,57 @@
       "credit": "\"Fiat_147\" por lael.eugenio - CC Attribution",
       "source": "https://sketchfab.com/3d-models/fiat-147-6c643d284d144dcb8db46ab11285ec0b",
       "author": "lael.eugenio",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "fiat-argo",
+      "name": "Fiat Argo",
+      "make": "Fiat",
+      "match": [
+        "argo"
+      ],
+      "bodyType": 0,
+      "file": "models/fiat-argo.glb",
+      "sizeBytes": 1228396,
+      "sha256": "f5100ad7891d0510298f12c1848b9749ee88d0379bd4cfa40b23877acb91b3ce",
+      "credit": "\"FIAT Argo\" por wjmatos - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/fiat-argo-5fd176af97884d1eabdce909f9a854ed",
+      "author": "wjmatos",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "fiat-bravo",
+      "name": "Fiat Bravo",
+      "make": "Fiat",
+      "match": [
+        "bravo"
+      ],
+      "bodyType": 0,
+      "file": "models/fiat-bravo.glb",
+      "sizeBytes": 936548,
+      "sha256": "aa868347381a84ef5cbbb21c8510633f0c78f428cfdc4a2135b570a835deef1d",
+      "credit": "\"2011 Fiat Bravo\" por tonielpro520 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2011-fiat-bravo-e59c3d9c7eb34afeb9a96ada26110138",
+      "author": "tonielpro520",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "fiat-doblo",
+      "name": "Fiat Doblo",
+      "make": "Fiat",
+      "match": [
+        "doblo"
+      ],
+      "bodyType": 2,
+      "file": "models/fiat-doblo.glb",
+      "sizeBytes": 633680,
+      "sha256": "f70628ecf7c67ec9645d85b950f702bc691bc92f8e5a60f2c548bac5db923dd6",
+      "credit": "\"Fiat Doblo MK1 2000-2021\" por Merc_TV - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/fiat-doblo-mk1-2000-2021-11103d960278407b9e612907d26fc63c",
+      "author": "Merc_TV",
       "license": "CC Attribution",
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
@@ -254,6 +1036,40 @@
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
     {
+      "id": "fiat-stilo",
+      "name": "Fiat Stilo",
+      "make": "Fiat",
+      "match": [
+        "stilo"
+      ],
+      "bodyType": 0,
+      "file": "models/fiat-stilo.glb",
+      "sizeBytes": 406780,
+      "sha256": "19d4c5edb5bbd98f702bbeecef271e2d4489550aa963ed300490f2ed5080cec3",
+      "credit": "\"Fiat Stilo 2001-2010\" por Merc_TV - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/fiat-stilo-2001-2010-4df3e95d810e426abe8c66dc4500531f",
+      "author": "Merc_TV",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "fiat-strada",
+      "name": "Fiat Strada",
+      "make": "Fiat",
+      "match": [
+        "strada"
+      ],
+      "bodyType": 3,
+      "file": "models/fiat-strada.glb",
+      "sizeBytes": 1774436,
+      "sha256": "55cd76b62a067bad80b1334596856ce5d23bf0522f3577e1c80026d9757f74d5",
+      "credit": "\"Fiat Strada Silver Pickup\" por Hortamat - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/fiat-strada-silver-pickup-7b3fe57b295f4a579f46dc4303b98305",
+      "author": "Hortamat",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
       "id": "fiat-toro",
       "name": "Fiat Toro",
       "make": "Fiat",
@@ -291,6 +1107,23 @@
       "origName": "Fiat Uno 2001"
     },
     {
+      "id": "ford-bronco",
+      "name": "Ford Bronco",
+      "make": "Ford",
+      "match": [
+        "bronco"
+      ],
+      "bodyType": 2,
+      "file": "models/ford-bronco.glb",
+      "sizeBytes": 1141876,
+      "sha256": "27e0b4fcf7b13328d43dd94d61d436c5353326c9217f87f82771a6dd1d221d51",
+      "credit": "\"2021 Ford Bronco 2-door\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2021-ford-bronco-2-door-98b8590146a8447da52a1fefce064f0b",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
       "id": "ford-corcel",
       "name": "Ford Corcel II",
       "make": "Ford",
@@ -308,6 +1141,23 @@
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
     {
+      "id": "ford-courier",
+      "name": "Ford Courier",
+      "make": "Ford",
+      "match": [
+        "courier"
+      ],
+      "bodyType": 3,
+      "file": "models/ford-courier.glb",
+      "sizeBytes": 1731080,
+      "sha256": "4d1c4407ca7936574e77b959bece896749b75fafe6fe7e91a4695f027de41f02",
+      "credit": "\"2025 Ford Transit Courier Trend 1.5\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2025-ford-transit-courier-trend-15-391f0e08a9af4a388a669433c55a7dd9",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
       "id": "ford-ecosport",
       "name": "Ford EcoSport",
       "make": "Ford",
@@ -321,6 +1171,23 @@
       "credit": "\"Ford Ecosport\" por BHP3D - CC Attribution",
       "source": "https://sketchfab.com/3d-models/ford-ecosport-3f06f5bc72274089b06e4bc838ea4223",
       "author": "BHP3D",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "ford-edge",
+      "name": "Ford Edge",
+      "make": "Ford",
+      "match": [
+        "edge"
+      ],
+      "bodyType": 2,
+      "file": "models/ford-edge.glb",
+      "sizeBytes": 86932,
+      "sha256": "6c99d2674ebc9bc33ad229703f0c4423c9bf1f3bb4c12512647682a1ca45ecc5",
+      "credit": "\"Ford Edge\" por David_Holiday - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/ford-edge-a31460ab15304653b842b867ca02aea7",
+      "author": "David_Holiday",
       "license": "CC Attribution",
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
@@ -342,6 +1209,57 @@
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
     {
+      "id": "ford-fiesta",
+      "name": "Ford Fiesta",
+      "make": "Ford",
+      "match": [
+        "fiesta"
+      ],
+      "bodyType": 0,
+      "file": "models/ford-fiesta.glb",
+      "sizeBytes": 579220,
+      "sha256": "94d0e3ec5fb0a99fd0576f407a224a34b43220f25bec9cbfe54158b64c58a3a6",
+      "credit": "\"2009 Ford Fiesta Zetec S\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2009-ford-fiesta-zetec-s-5f56074036414cdcb5f1f851b1222a61",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "ford-focus",
+      "name": "Ford Focus",
+      "make": "Ford",
+      "match": [
+        "focus"
+      ],
+      "bodyType": 0,
+      "file": "models/ford-focus.glb",
+      "sizeBytes": 1392480,
+      "sha256": "226bfb57224a51c98514eb7a1cfb708cf20a85b4f7a73d2d5395ccfce464090c",
+      "credit": "\"Ford Focus Sedan\" por BHP3D - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/ford-focus-sedan-9bc5e9e5edd5487f97d8501a22c3c8b5",
+      "author": "BHP3D",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "ford-fusion",
+      "name": "Ford Fusion",
+      "make": "Ford",
+      "match": [
+        "fusion"
+      ],
+      "bodyType": 1,
+      "file": "models/ford-fusion.glb",
+      "sizeBytes": 916856,
+      "sha256": "58cc6b78202f0fde938ea7b5967dcf967bde10723bbdf1f7e30b710a47521649",
+      "credit": "\"Ford Fusion 3D Model (High Quality)\" por Mpgs.studio3DModels - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/ford-fusion-3d-model-high-quality-63e41ae2e64f433bb12aae11a2a76b78",
+      "author": "Mpgs.studio3DModels",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
       "id": "ford-ka",
       "name": "Ford Ka",
       "make": "Ford",
@@ -359,6 +1277,23 @@
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
     {
+      "id": "ford-mustang",
+      "name": "Ford Mustang",
+      "make": "Ford",
+      "match": [
+        "mustang"
+      ],
+      "bodyType": 1,
+      "file": "models/ford-mustang.glb",
+      "sizeBytes": 926592,
+      "sha256": "5dadb09993bc5fdff7fdc250a50da90984cd38baf88852cbeb1240efa4c47045",
+      "credit": "\"Ford Mustang Shelby GT500\" por Jiaxing - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/ford-mustang-shelby-gt500-0eaa7a16796540f29461ddae05ecdeb3",
+      "author": "Jiaxing",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
       "id": "ford-ranger",
       "name": "Ford Ranger",
       "make": "Ford",
@@ -372,6 +1307,74 @@
       "credit": "\"Ford Ranger Offroad\" por CursedCrown - CC Attribution",
       "source": "https://sketchfab.com/3d-models/ford-ranger-offroad-7c94a52bf2f14060bd054f51f7b06d19",
       "author": "CursedCrown",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "ford-territory",
+      "name": "Ford Territory",
+      "make": "Ford",
+      "match": [
+        "territory"
+      ],
+      "bodyType": 2,
+      "file": "models/ford-territory.glb",
+      "sizeBytes": 2004156,
+      "sha256": "673277fa26c20acddfa8cd4cf909b6ff9efc5c5e43049515e00d6028d9181111",
+      "credit": "\"Ford Territory 2019\" por teenlin3 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/ford-territory-2019-3ffaed1652d04231afb7c193860064aa",
+      "author": "teenlin3",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gwm-haval-h6",
+      "name": "GWM Haval H6",
+      "make": "GWM",
+      "match": [
+        "haval h6"
+      ],
+      "bodyType": 2,
+      "file": "models/gwm-haval-h6.glb",
+      "sizeBytes": 1818068,
+      "sha256": "ade8a942fd9a2c63531360696d2ef83cbdc9c43717a54b6373b1f86bd80f7785",
+      "credit": "\"HAVAL H6 HEV 2024\" por GARAGISTA - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/haval-h6-hev-2024-5f4841ba0ea344b0b78f1938c6f3dd37",
+      "author": "GARAGISTA",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gwm-haval-jolion",
+      "name": "GWM Haval Jolion",
+      "make": "GWM",
+      "match": [
+        "haval jolion"
+      ],
+      "bodyType": 2,
+      "file": "models/gwm-haval-jolion.glb",
+      "sizeBytes": 2040116,
+      "sha256": "d9c3f1f5b80915aff0d7acef72daeeda57a73d74d0765f906d02f88dae711c6a",
+      "credit": "\"Haval Jolion\" por teenlin3 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/haval-jolion-7f04456182144ca8b5d419b16e8d4820",
+      "author": "teenlin3",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gwm-ora-03",
+      "name": "GWM Ora 03",
+      "make": "GWM",
+      "match": [
+        "ora 03"
+      ],
+      "bodyType": 0,
+      "file": "models/gwm-ora-03.glb",
+      "sizeBytes": 634984,
+      "sha256": "3a58b0ac74140bf26690970502e86502960ed0b789f358461ab82cf11eb0cc30",
+      "credit": "\"GWM Ora Good Cat 03 ES11\" por Nieve5677 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/gwm-ora-good-cat-03-es11-97956f36470c4ec4aa5a85164d2e22f3",
+      "author": "Nieve5677",
       "license": "CC Attribution",
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
@@ -410,6 +1413,23 @@
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
     {
+      "id": "hyundai-azera",
+      "name": "Hyundai Azera",
+      "make": "Hyundai",
+      "match": [
+        "azera"
+      ],
+      "bodyType": 1,
+      "file": "models/hyundai-azera.glb",
+      "sizeBytes": 895364,
+      "sha256": "6ee011a5dbd6827bacd2c802b76bcb5a5c70de0f6a0da233345a9049b8d2bc6b",
+      "credit": "\"2009 Hyundai Azera\" por Nieve5677 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2009-hyundai-azera-711b67ea05f9441a863dce4badaca660",
+      "author": "Nieve5677",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
       "id": "hyundai-creta",
       "name": "Hyundai Creta",
       "make": "Hyundai",
@@ -425,6 +1445,108 @@
       "author": "007",
       "license": "CC Attribution",
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hyundai-elantra",
+      "name": "Hyundai Elantra",
+      "make": "Hyundai",
+      "match": [
+        "elantra"
+      ],
+      "bodyType": 1,
+      "file": "models/hyundai-elantra.glb",
+      "sizeBytes": 1593652,
+      "sha256": "8487c7e556be12336d71e261e6009c8ae2dc776da7147f9d2c0d5fe06b0320a2",
+      "credit": "\"2024 Hyundai Elantra N\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2024-hyundai-elantra-n-4ba1b1b0eb844e318cc708ada1f2f51f",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "hyundai-i30",
+      "name": "Hyundai i30",
+      "make": "Hyundai",
+      "match": [
+        "i30"
+      ],
+      "bodyType": 0,
+      "file": "models/hyundai-i30.glb",
+      "sizeBytes": 894920,
+      "sha256": "ba4dec32cec69a0d9ca07d69a38818dd9a9e9abf647d73a928a3e8e78ac4011b",
+      "credit": "\"2018 Hyundai i30 N\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2018-hyundai-i30-n-c85b558abbd14acab590f92be22423a4",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "hyundai-ix35",
+      "name": "Hyundai ix35",
+      "make": "Hyundai",
+      "match": [
+        "ix35"
+      ],
+      "bodyType": 2,
+      "file": "models/hyundai-ix35.glb",
+      "sizeBytes": 838768,
+      "sha256": "b147831734ecfffa494be926a7f5385a86030258a92ab9edbd9e3e747f7807b6",
+      "credit": "\"Hyundai ix35 (Tucson)\" por Savelliy 07 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/hyundai-ix35-tucson-e239ad27c5854f4189fe467ffb1ec303",
+      "author": "Savelliy 07",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hyundai-santa-fe",
+      "name": "Hyundai Santa Fe",
+      "make": "Hyundai",
+      "match": [
+        "santa fe"
+      ],
+      "bodyType": 2,
+      "file": "models/hyundai-santa-fe.glb",
+      "sizeBytes": 1894504,
+      "sha256": "2cf2cd0964e09f52555f5bd067e0823bbc65f4125ec19d65f85895a619c2dcb2",
+      "credit": "\"2020 Hyundai Santa Fe TM 380T HTrac China\" por Ddiaz Design - CC Attribution-NonCommercial",
+      "source": "https://sketchfab.com/3d-models/2020-hyundai-santa-fe-tm-380t-htrac-china-0b21aa4f375249ff9fd421a0e41aa55e",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "hyundai-tucson",
+      "name": "Hyundai Tucson",
+      "make": "Hyundai",
+      "match": [
+        "tucson"
+      ],
+      "bodyType": 2,
+      "file": "models/hyundai-tucson.glb",
+      "sizeBytes": 149848,
+      "sha256": "685912f7511831eb7bce82ff55856534525100eea110b60b673ea188e587bc3a",
+      "credit": "\"2015 Hyundai Tucson\" por razor24 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2015-hyundai-tucson-7674a3bd168a451daf73fc0a33d39589",
+      "author": "razor24",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hyundai-veloster",
+      "name": "Hyundai Veloster",
+      "make": "Hyundai",
+      "match": [
+        "veloster"
+      ],
+      "bodyType": 0,
+      "file": "models/hyundai-veloster.glb",
+      "sizeBytes": 2251832,
+      "sha256": "45b496d6acce24c0818f6f79a67149877aa2ed3cbb3953c60815078de74f76f1",
+      "credit": "\"2022 Hyundai Veloster N\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2022-hyundai-veloster-n-d85ea2322d814899ad5905210f2c0e5a",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
       "id": "jeep-compass",
@@ -461,6 +1583,397 @@
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
     {
+      "id": "kia-carnival",
+      "name": "Kia Carnival",
+      "make": "Kia",
+      "match": [
+        "carnival"
+      ],
+      "bodyType": 2,
+      "file": "models/kia-carnival.glb",
+      "sizeBytes": 1209592,
+      "sha256": "d090e588e54915395f9171ac9622b0d4612db0e9ee6efc7f0dab3ecf810753a0",
+      "credit": "\"Kia Carnival 2011\" por Doz3 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/kia-carnival-2011-855c464351f244cbaafa8269a5d472df",
+      "author": "Doz3",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "kia-cerato",
+      "name": "Kia Cerato",
+      "make": "Kia",
+      "match": [
+        "cerato"
+      ],
+      "bodyType": 1,
+      "file": "models/kia-cerato.glb",
+      "sizeBytes": 1938948,
+      "sha256": "f0c63881a2c6fbd6f57dc6820b29bad3ac577f7507eed33ce38670b7ae6b8cbc",
+      "credit": "\"Kia Cerato 2014\" por teenlin3 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/kia-cerato-2014-0bc7438d41914a6ab094b6fb59e3857d",
+      "author": "teenlin3",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "kia-ev6",
+      "name": "Kia EV6",
+      "make": "Kia",
+      "match": [
+        "ev6"
+      ],
+      "bodyType": 2,
+      "file": "models/kia-ev6.glb",
+      "sizeBytes": 5419004,
+      "sha256": "62cf9f1ddc3fc478f8337ac54776cd9e66cf04a15346e1be2c9195ea4b6e0177",
+      "credit": "\"2022 Kia EV6 GT-Line AWD\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2022-kia-ev6-gt-line-awd-776181e22d694282b90c50969298b84c",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "kia-niro",
+      "name": "Kia Niro",
+      "make": "Kia",
+      "match": [
+        "niro"
+      ],
+      "bodyType": 2,
+      "file": "models/kia-niro.glb",
+      "sizeBytes": 5250092,
+      "sha256": "78494e31bd8dd4ac748fa91c07cf058592a4fd7e188381d87369841e18a529ed",
+      "credit": "\"2024 Kia Niro PHEV Dynamic Line\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2024-kia-niro-phev-dynamic-line-ba2a3f3add114727b639d72b4548cae2",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "kia-picanto",
+      "name": "Kia Picanto",
+      "make": "Kia",
+      "match": [
+        "picanto"
+      ],
+      "bodyType": 0,
+      "file": "models/kia-picanto.glb",
+      "sizeBytes": 4315112,
+      "sha256": "fdc5b214c2be9749c0492a124481fd4eb4818e007ef78ade57a1f1263b5266d7",
+      "credit": "\"2024 Kia Picanto GT-Line\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2024-kia-picanto-gt-line-8727b8185a8a4a5f963802984577a5fe",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "kia-rio",
+      "name": "Kia Rio",
+      "make": "Kia",
+      "match": [
+        "rio"
+      ],
+      "bodyType": 0,
+      "file": "models/kia-rio.glb",
+      "sizeBytes": 989004,
+      "sha256": "75775b1af16784ef9a5a1ac022965e10ab75d0414c48d236b1f9df8e6b3ed196",
+      "credit": "\"2021 Kia Rio\" por tonielpro520 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2021-kia-rio-82803d9c4afb4cf2867ef364d31e6528",
+      "author": "tonielpro520",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "kia-sorento",
+      "name": "Kia Sorento",
+      "make": "Kia",
+      "match": [
+        "sorento"
+      ],
+      "bodyType": 2,
+      "file": "models/kia-sorento.glb",
+      "sizeBytes": 2973192,
+      "sha256": "28344803a20e792de34bac2b11f9a24bd935f1f2cf75e14b29f1014a7c8fcd40",
+      "credit": "\"2022 Kia Sorento PHEV Executive Line\" por twr422 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2022-kia-sorento-phev-executive-line-340ded1d34c149a095b3281a1232494a",
+      "author": "twr422",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "kia-soul",
+      "name": "Kia Soul",
+      "make": "Kia",
+      "match": [
+        "soul"
+      ],
+      "bodyType": 0,
+      "file": "models/kia-soul.glb",
+      "sizeBytes": 798924,
+      "sha256": "5fc5a6bc2b7a8f6b3c8dff3f3d976c10acee4a9739621e435b65dc772e69735a",
+      "credit": "\"2020 Kia Soul EX\" por koenns - CC Attribution-NonCommercial",
+      "source": "https://sketchfab.com/3d-models/2020-kia-soul-ex-66a5ec05ce244032a925b875fd4fbde1",
+      "author": "koenns",
+      "license": "CC Attribution-NonCommercial",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "kia-sportage",
+      "name": "Kia Sportage",
+      "make": "Kia",
+      "match": [
+        "sportage"
+      ],
+      "bodyType": 2,
+      "file": "models/kia-sportage.glb",
+      "sizeBytes": 1985920,
+      "sha256": "ff0b19b2cb1e5b17c343ae36e69a97d2f68d8fc38741b74fd43a2f25a519fe73",
+      "credit": "\"Kia Sportage\" por karaman.arman - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/kia-sportage-98a84407998a4bc6b4dee912b289f15b",
+      "author": "karaman.arman",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "kia-stinger",
+      "name": "Kia Stinger",
+      "make": "Kia",
+      "match": [
+        "stinger"
+      ],
+      "bodyType": 1,
+      "file": "models/kia-stinger.glb",
+      "sizeBytes": 6082060,
+      "sha256": "c0c00be0452e65d35d62621545d4cdf2b81edb7775a1b6eef43bab29ae7db4d5",
+      "credit": "\"Kia Stinger\" por Mona x Supercars - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/kia-stinger-b1493e68069f4b869743de7a4220a4f4",
+      "author": "Mona x Supercars",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "landrover-discovery",
+      "name": "Land Rover Discovery",
+      "make": "Land Rover",
+      "match": [
+        "discovery"
+      ],
+      "bodyType": 2,
+      "file": "models/landrover-discovery.glb",
+      "sizeBytes": 8668352,
+      "sha256": "e4dac6e8b8480e09c27af7875a22fa83b6f2425b36e349c83f5bb0ac362340f4",
+      "credit": "\"Land Rover Discovery 4\" por iMasterProX - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/land-rover-discovery-4-022713ef15cc4863927fc6c5180e9e59",
+      "author": "iMasterProX",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "landrover-range-rover",
+      "name": "Land Rover Range Rover",
+      "make": "Land Rover",
+      "match": [
+        "range rover"
+      ],
+      "bodyType": 2,
+      "file": "models/landrover-range-rover.glb",
+      "sizeBytes": 2419712,
+      "sha256": "14142a4501521211090c8475b5d50418f6cd038acf322d45a262545a28744821",
+      "credit": "\"2016 Custom Land Rover Range Rover Sport\" por K  E  N | 3DModels - CC Attribution-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2016-custom-land-rover-range-rover-sport-54b717eea6ab44f9820736cbbc4dd566",
+      "author": "K  E  N | 3DModels",
+      "license": "CC Attribution-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "landrover-range-rover-evoque",
+      "name": "Land Rover Range Rover Evoque",
+      "make": "Land Rover",
+      "match": [
+        "range rover evoque"
+      ],
+      "bodyType": 2,
+      "file": "models/landrover-range-rover-evoque.glb",
+      "sizeBytes": 562704,
+      "sha256": "87f72a099ababd4cb34224a82d733cbeb56d763d661cb2affed37c3bf6603b9a",
+      "credit": "\"2011 Land Rover Range Rover Evoque\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2011-land-rover-range-rover-evoque-3454824aab8545578f6a155d64dea273",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "landrover-range-rover-sport",
+      "name": "Land Rover Range Rover Sport",
+      "make": "Land Rover",
+      "match": [
+        "range rover sport"
+      ],
+      "bodyType": 2,
+      "file": "models/landrover-range-rover-sport.glb",
+      "sizeBytes": 1004568,
+      "sha256": "46eb80a575abe2a2c911cfee24001fe0a669cf7d12f890ec27fa23fb69182cba",
+      "credit": "\"2015 Land Rover Range Rover Sport SVR\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2015-land-rover-range-rover-sport-svr-a2dfdeac07f8423a8be99419ac215d7a",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "landrover-range-rover-velar",
+      "name": "Land Rover Range Rover Velar",
+      "make": "Land Rover",
+      "match": [
+        "range rover velar"
+      ],
+      "bodyType": 2,
+      "file": "models/landrover-range-rover-velar.glb",
+      "sizeBytes": 123344,
+      "sha256": "df24b69152a849c16311540ff2c944dbf35039b3328d4fc29565a72d1830c530",
+      "credit": "\"Land Rover Range Rover Velar\" por Mona x Supercars - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/land-rover-range-rover-velar-494c03e056674423a8ca2e2af0c01eef",
+      "author": "Mona x Supercars",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "mercedes-amg-gt",
+      "name": "Mercedes-Benz AMG GT",
+      "make": "Mercedes-Benz",
+      "match": [
+        "amg gt"
+      ],
+      "bodyType": 1,
+      "file": "models/mercedes-amg-gt.glb",
+      "sizeBytes": 3638956,
+      "sha256": "3fc923b1e8b1c713d7530eb130e64f5144da442600eda2927b3371174aae41eb",
+      "credit": "\"Mercedes-Benz AMG GT Black Series\" por Tiaan Pretorius - CC Attribution-NonCommercial",
+      "source": "https://sketchfab.com/3d-models/mercedes-benz-amg-gt-black-series-a1c89ee2c731474dacc20701555915c5",
+      "author": "Tiaan Pretorius",
+      "license": "CC Attribution-NonCommercial",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "mercedes-classe-c",
+      "name": "Mercedes-Benz Classe C",
+      "make": "Mercedes-Benz",
+      "match": [
+        "classe c"
+      ],
+      "bodyType": 1,
+      "file": "models/mercedes-classe-c.glb",
+      "sizeBytes": 2778168,
+      "sha256": "f1b49fcbfc7d109780582d5785d60195443b649b68a790e0162f444c1d853f2b",
+      "credit": "\"Mercedes-Benz C-Class W206 AMG-Line 2022\" por ceron_alex - CC Attribution-NonCommercial",
+      "source": "https://sketchfab.com/3d-models/mercedes-benz-c-class-w206-amg-line-2022-21393b5f402543848db2f26f95a2e9fa",
+      "author": "ceron_alex",
+      "license": "CC Attribution-NonCommercial",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "mercedes-classe-e",
+      "name": "Mercedes-Benz Classe E",
+      "make": "Mercedes-Benz",
+      "match": [
+        "classe e"
+      ],
+      "bodyType": 1,
+      "file": "models/mercedes-classe-e.glb",
+      "sizeBytes": 3881092,
+      "sha256": "29ffab5fbe0a240c37d8fce94999cc27d2037f6aef30c73a17b87c748e1b1bf1",
+      "credit": "\"Mercedes E Class W212\" por Peter_D - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/mercedes-e-class-w212-119c5e10733142b197aa53b86f6aeb04",
+      "author": "Peter_D",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "mercedes-classe-g",
+      "name": "Mercedes-Benz Classe G",
+      "make": "Mercedes-Benz",
+      "match": [
+        "classe g"
+      ],
+      "bodyType": 2,
+      "file": "models/mercedes-classe-g.glb",
+      "sizeBytes": 2119668,
+      "sha256": "61ae57a1f1c4045c2af14cf91dd61f9348f26912b1cfc45c93317d98c3382d16",
+      "credit": "\"2020 Mercedes-Benz G-Class AMG G63\" por Outlaw Games™ - CC Attribution-NonCommercial",
+      "source": "https://sketchfab.com/3d-models/2020-mercedes-benz-g-class-amg-g63-52296f1a65d54a85a2ed7cb67604e554",
+      "author": "Outlaw Games™",
+      "license": "CC Attribution-NonCommercial",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "mercedes-gla",
+      "name": "Mercedes-Benz GLA",
+      "make": "Mercedes-Benz",
+      "match": [
+        "gla"
+      ],
+      "bodyType": 2,
+      "file": "models/mercedes-gla.glb",
+      "sizeBytes": 1641084,
+      "sha256": "62b5bb60d5dd0fea3d8a08c03470f8e8bba395c5354bf5836f352853568b8c4a",
+      "credit": "\"Mercedes-Benz GLA-Class 2020\" por ItsDiyor - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/mercedes-benz-gla-class-2020-ab7b5df3ba634f38a14effde3d542466",
+      "author": "ItsDiyor",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "mercedes-sprinter",
+      "name": "Mercedes-Benz Sprinter",
+      "make": "Mercedes-Benz",
+      "match": [
+        "sprinter"
+      ],
+      "bodyType": 2,
+      "file": "models/mercedes-sprinter.glb",
+      "sizeBytes": 1003148,
+      "sha256": "09bcbd0b8270e4877782f69f30923a749a57e8f8a95e7ce8a8a41591fcc9e29b",
+      "credit": "\"Mercedes Benz Sprinter 2006\" por Max - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/mercedes-benz-sprinter-2006-f69de1315bb049c8946d57f6006acd73",
+      "author": "Max",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "mitsubishi-asx",
+      "name": "Mitsubishi ASX",
+      "make": "Mitsubishi",
+      "match": [
+        "asx"
+      ],
+      "bodyType": 2,
+      "file": "models/mitsubishi-asx.glb",
+      "sizeBytes": 1329416,
+      "sha256": "25b8dc88bda8704c19709f237f9a76ee5ea7623ed99f7d9278a2bdba2e77595c",
+      "credit": "\"Mitsubishi ASX\" por Ford mondeo - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/mitsubishi-asx-79304f5b3fd342ad812cd584695ebbad",
+      "author": "Ford mondeo",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "mitsubishi-eclipse-cross",
+      "name": "Mitsubishi Eclipse Cross",
+      "make": "Mitsubishi",
+      "match": [
+        "eclipse cross"
+      ],
+      "bodyType": 2,
+      "file": "models/mitsubishi-eclipse-cross.glb",
+      "sizeBytes": 1983680,
+      "sha256": "76853fa7978e297eebfec8562595728511e08522e407637a0a4b645d423d7829",
+      "credit": "\"2024 Mitsubishi Eclipse Cross GLX\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2024-mitsubishi-eclipse-cross-glx-a822140947d44b6896d9408a618d60d3",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
       "id": "mitsubishi-l200",
       "name": "Mitsubishi L200",
       "make": "Mitsubishi",
@@ -476,6 +1989,74 @@
       "credit": "\"Mitsubishi L200\" por David_Holiday - CC Attribution",
       "source": "https://sketchfab.com/3d-models/mitsubishi-l200-372e50454f3246239a5a1551f839f862",
       "author": "David_Holiday",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "mitsubishi-lancer",
+      "name": "Mitsubishi Lancer",
+      "make": "Mitsubishi",
+      "match": [
+        "lancer"
+      ],
+      "bodyType": 1,
+      "file": "models/mitsubishi-lancer.glb",
+      "sizeBytes": 1109112,
+      "sha256": "2ce200ae4e54c446221168eba5c9cb919e5970ac3c2dc32c5a412ac350b280d4",
+      "credit": "\"Mitsubishi Lancer Evolution 6  | www.vecarz.com\" por vecarz - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/mitsubishi-lancer-evolution-6-wwwvecarzcom-c3d5dcd8ff724bc88c46760d92fc5188",
+      "author": "vecarz",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "mitsubishi-lancer-evolution",
+      "name": "Mitsubishi Lancer Evolution",
+      "make": "Mitsubishi",
+      "match": [
+        "lancer evolution"
+      ],
+      "bodyType": 1,
+      "file": "models/mitsubishi-lancer-evolution.glb",
+      "sizeBytes": 2000084,
+      "sha256": "21e0c3a7ec87cef0481fce7b27834e648ae7a44a1d05fbe851f1c1019238f680",
+      "credit": "\"2002 Mitsubishi Lancer Evolution VII DAMD - 2F2F\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2002-mitsubishi-lancer-evolution-vii-damd-2f2f-390897ff7fe9449aa77a2d640e2caff9",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "mitsubishi-outlander",
+      "name": "Mitsubishi Outlander",
+      "make": "Mitsubishi",
+      "match": [
+        "outlander"
+      ],
+      "bodyType": 2,
+      "file": "models/mitsubishi-outlander.glb",
+      "sizeBytes": 2784672,
+      "sha256": "1193a322d429cb44940ab2db4e80dfa99176cd6442f43c9272aa09298e30276e",
+      "credit": "\"2026 Mitsubishi Outlander ES\" por twr422 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2026-mitsubishi-outlander-es-6347047d7187409aa85df73559f5298e",
+      "author": "twr422",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "mitsubishi-pajero",
+      "name": "Mitsubishi Pajero",
+      "make": "Mitsubishi",
+      "match": [
+        "pajero"
+      ],
+      "bodyType": 2,
+      "file": "models/mitsubishi-pajero.glb",
+      "sizeBytes": 703420,
+      "sha256": "3b8b9e5d31b752b6c95de7a115401a67f22954e4a77e1f15f4ee2b10f5a935c3",
+      "credit": "\"Mitsubishi Pajero 4WD [FREE / GAMEREADY]\" por rileylane - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/mitsubishi-pajero-4wd-free-gameready-bec38f586d9349ee9c1f295b6f5569cb",
+      "author": "rileylane",
       "license": "CC Attribution",
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
@@ -498,6 +2079,125 @@
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
     {
+      "id": "nissan-gt-r",
+      "name": "Nissan GT-R",
+      "make": "Nissan",
+      "match": [
+        "gt-r"
+      ],
+      "bodyType": 1,
+      "file": "models/nissan-gt-r.glb",
+      "sizeBytes": 219244,
+      "sha256": "b4a3f8be2a54c10b33a8146476af8b4797b2f60178c04c61771b5d8e7d9aa5e8",
+      "credit": "\"Nissan Skyline (R32) GT-R\" por Lexyc16 - CC Attribution-NonCommercial",
+      "source": "https://sketchfab.com/3d-models/nissan-skyline-r32-gt-r-8810e677eca543a6b840cf67dd064aa4",
+      "author": "Lexyc16",
+      "license": "CC Attribution-NonCommercial",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "nissan-kicks",
+      "name": "Nissan Kicks",
+      "make": "Nissan",
+      "match": [
+        "kicks"
+      ],
+      "bodyType": 2,
+      "file": "models/nissan-kicks.glb",
+      "sizeBytes": 1308280,
+      "sha256": "fd0b167ae9b58c6286ae20cc96a6b55912ce9e56384fabaeee6ac8d64e7992e1",
+      "credit": "\"2021 Nissan Kicks\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2021-nissan-kicks-942244be457745678c54a7ff5330ba8d",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "nissan-leaf",
+      "name": "Nissan Leaf",
+      "make": "Nissan",
+      "match": [
+        "leaf"
+      ],
+      "bodyType": 0,
+      "file": "models/nissan-leaf.glb",
+      "sizeBytes": 1930292,
+      "sha256": "787f1e5c7e6881cf15228abfff44ca982dc713bfb0df2c11cc933ad7bc82c41d",
+      "credit": "\"2023 Nissan Leaf SV Plus\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2023-nissan-leaf-sv-plus-dc43dc90417f4a34911445d48bf89da5",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "nissan-livina",
+      "name": "Nissan Livina",
+      "make": "Nissan",
+      "match": [
+        "livina"
+      ],
+      "bodyType": 0,
+      "file": "models/nissan-livina.glb",
+      "sizeBytes": 2220424,
+      "sha256": "cad5af3ed1d8416e91e2351724614cac818e2d276ea7a1d9a4164a67061d535c",
+      "credit": "\"Nissan Livina 2019\" por teenlin3 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/nissan-livina-2019-e19cca9161c54ea8a7b442fb6d162f68",
+      "author": "teenlin3",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "nissan-march",
+      "name": "Nissan March",
+      "make": "Nissan",
+      "match": [
+        "march"
+      ],
+      "bodyType": 0,
+      "file": "models/nissan-march.glb",
+      "sizeBytes": 529912,
+      "sha256": "2a7b9bfc1ac15a6326e738794a88a516c69f739624a52fc1c2505536a27effca",
+      "credit": "\"2004 Nissan March / Micra 1.2 K12\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2004-nissan-march-micra-12-k12-117a4b23752a4659bf6db90522c4b262",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "nissan-sentra",
+      "name": "Nissan Sentra",
+      "make": "Nissan",
+      "match": [
+        "sentra"
+      ],
+      "bodyType": 1,
+      "file": "models/nissan-sentra.glb",
+      "sizeBytes": 474272,
+      "sha256": "f781b3bcac51c15eb2bb9a8684cdb1b7854f80ce8116fa0ff795ff014dd761e9",
+      "credit": "\"2007 Nissan Sentra SE-R Spec V\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2007-nissan-sentra-se-r-spec-v-f9d64b5c5dda4870b7c83144956a993e",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "nissan-tiida",
+      "name": "Nissan Tiida",
+      "make": "Nissan",
+      "match": [
+        "tiida"
+      ],
+      "bodyType": 0,
+      "file": "models/nissan-tiida.glb",
+      "sizeBytes": 510216,
+      "sha256": "0650d675af421c2c645ece628f3b877b58951585a17aa689c36cfccf24c5b1fb",
+      "credit": "\"2011 Nissan Versa SL Hatchback / Tiida Emotion\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2011-nissan-versa-sl-hatchback-tiida-emotion-121108a79a0449c9b668acbb22fcf72d",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
       "id": "nissan-versa",
       "name": "Nissan Versa",
       "make": "Nissan",
@@ -511,6 +2211,40 @@
       "credit": "\"[FREE] Nissan Versa 1.8 SL 2010\" por Velrifea - CC Attribution",
       "source": "https://sketchfab.com/3d-models/free-nissan-versa-18-sl-2010-3745e5e9b3ef4bacb1a9476b5f15c2c6",
       "author": "Velrifea",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "nissan-x-trail",
+      "name": "Nissan X-Trail",
+      "make": "Nissan",
+      "match": [
+        "x-trail"
+      ],
+      "bodyType": 2,
+      "file": "models/nissan-x-trail.glb",
+      "sizeBytes": 1953548,
+      "sha256": "982fd34b6ba2a7db55a23c50d6738df0f61435310d0a845d9e2cebb08fe3d080",
+      "credit": "\"2023 Nissan X-Trail 4x4-i\" por Ddiaz Design - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2023-nissan-x-trail-4x4-i-f9f2cbdacac74ee7acfe1c731195ccaa",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "peugeot-2008",
+      "name": "Peugeot 2008",
+      "make": "Peugeot",
+      "match": [
+        "2008"
+      ],
+      "bodyType": 2,
+      "file": "models/peugeot-2008.glb",
+      "sizeBytes": 3207700,
+      "sha256": "f149c4f13a2487ab5b28b3d9d87082fbfde8e4fc0909125123790e3335407ab1",
+      "credit": "\"2020 Peugeot 2008\" por David_Holiday - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2020-peugeot-2008-93efd164d3374295a8ac04c36e329429",
+      "author": "David_Holiday",
       "license": "CC Attribution",
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
@@ -532,6 +2266,23 @@
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
     {
+      "id": "peugeot-207",
+      "name": "Peugeot 207",
+      "make": "Peugeot",
+      "match": [
+        "207"
+      ],
+      "bodyType": 0,
+      "file": "models/peugeot-207.glb",
+      "sizeBytes": 3341660,
+      "sha256": "d0fcaa87552a023a7c2fc7546173425312b1d26d9f31a6838e03c18009c87bb7",
+      "credit": "\"peugeot 207\" por DR1KING100K - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/peugeot-207-ef5d59b78b96496fab2731b138820ea2",
+      "author": "DR1KING100K",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
       "id": "peugeot-208",
       "name": "Peugeot 208",
       "make": "Peugeot",
@@ -549,6 +2300,193 @@
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
     {
+      "id": "peugeot-3008",
+      "name": "Peugeot 3008",
+      "make": "Peugeot",
+      "match": [
+        "3008"
+      ],
+      "bodyType": 2,
+      "file": "models/peugeot-3008.glb",
+      "sizeBytes": 613312,
+      "sha256": "728623de3d2b139febf18509da415f1bd62f398bfc87bd13dbac81b0e9d1a123",
+      "credit": "\"Peugeot 3008\" por iSteven - CC Attribution-NonCommercial",
+      "source": "https://sketchfab.com/3d-models/peugeot-3008-4f7c7318a29d4e16a6047c2d58bba28d",
+      "author": "iSteven",
+      "license": "CC Attribution-NonCommercial",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "peugeot-307",
+      "name": "Peugeot 307",
+      "make": "Peugeot",
+      "match": [
+        "307"
+      ],
+      "bodyType": 0,
+      "file": "models/peugeot-307.glb",
+      "sizeBytes": 1449380,
+      "sha256": "7e65f2728d61a55d46e4f47cda5952aa3a20a693a8ca2c73e52e013b1bb6e3fe",
+      "credit": "\"2008 Peugeot 307\" por tonielpro520 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2008-peugeot-307-eb357098ec05483986262ad8eb8ab0cc",
+      "author": "tonielpro520",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "peugeot-308",
+      "name": "Peugeot 308",
+      "make": "Peugeot",
+      "match": [
+        "308"
+      ],
+      "bodyType": 0,
+      "file": "models/peugeot-308.glb",
+      "sizeBytes": 2025164,
+      "sha256": "7f2215c46b17a6863a1e5eb8944ae49fbbeff32cdc2afc7c403319d4ae2930f1",
+      "credit": "\"2022 | Peugeot 308\" por kevin (ケビン) - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2022-peugeot-308-0d9c9c265bec42678bfc269c1a8cebc3",
+      "author": "kevin (ケビン)",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "peugeot-partner",
+      "name": "Peugeot Partner",
+      "make": "Peugeot",
+      "match": [
+        "partner"
+      ],
+      "bodyType": 2,
+      "file": "models/peugeot-partner.glb",
+      "sizeBytes": 1173000,
+      "sha256": "b62e07fb063e0d2a019e0cf00ec28b2ca24d09010ecca76fb660be099e608d9b",
+      "credit": "\"Peugeot E Partner SWB 2024\" por Nieve5677 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/peugeot-e-partner-swb-2024-02551ea9c21a4e1986435c1252fe977e",
+      "author": "Nieve5677",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "porsche-boxster",
+      "name": "Porsche Boxster",
+      "make": "Porsche",
+      "match": [
+        "boxster"
+      ],
+      "bodyType": 1,
+      "file": "models/porsche-boxster.glb",
+      "sizeBytes": 480996,
+      "sha256": "2722d444bcb3640624e73b6eb20a58df4d205392f2f6d04d2abcbd7a09d178e0",
+      "credit": "\"2010 Porsche Boxster Spyder\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2010-porsche-boxster-spyder-c0dee1a7f11e4650a9c54814abdba459",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "porsche-cayenne",
+      "name": "Porsche Cayenne",
+      "make": "Porsche",
+      "match": [
+        "cayenne"
+      ],
+      "bodyType": 2,
+      "file": "models/porsche-cayenne.glb",
+      "sizeBytes": 3723552,
+      "sha256": "9e0704e011fba1d17b7d3c8b80ff68f79ff99232460a10166670370c75873876",
+      "credit": "\"2022 Porsche Cayenne Turbo GT\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2022-porsche-cayenne-turbo-gt-74fbea5a4dfc4197839fdd2bf654369a",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "porsche-cayman",
+      "name": "Porsche Cayman",
+      "make": "Porsche",
+      "match": [
+        "cayman"
+      ],
+      "bodyType": 1,
+      "file": "models/porsche-cayman.glb",
+      "sizeBytes": 1937368,
+      "sha256": "ef5c7b45ce73fcbe1b451bd8e2fd7b592e73074fc7bcc6f6c02ccc6bbc4e7b1c",
+      "credit": "\"2020 Porsche 718 Cayman GT4\" por Outlaw Games™ - CC Attribution-NonCommercial",
+      "source": "https://sketchfab.com/3d-models/2020-porsche-718-cayman-gt4-357999b7e87642e38062623127a61bb2",
+      "author": "Outlaw Games™",
+      "license": "CC Attribution-NonCommercial",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "porsche-panamera",
+      "name": "Porsche Panamera",
+      "make": "Porsche",
+      "match": [
+        "panamera"
+      ],
+      "bodyType": 1,
+      "file": "models/porsche-panamera.glb",
+      "sizeBytes": 1709440,
+      "sha256": "70d82fc0fb0116b43f8c70bde6cc253e26e25f000d889b5ea5f570d594bb1efc",
+      "credit": "\"2017 Porsche Panamera Turbo\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2017-porsche-panamera-turbo-f472abb10e07442b80f46ade49a24d64",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "porsche-taycan",
+      "name": "Porsche Taycan",
+      "make": "Porsche",
+      "match": [
+        "taycan"
+      ],
+      "bodyType": 1,
+      "file": "models/porsche-taycan.glb",
+      "sizeBytes": 2228352,
+      "sha256": "e599eed6e1f186159570e9b56672341f2be681b5fbf9a4a8659d5b36aebac722",
+      "credit": "\"Porsche Taycan Cross Turismo\" por Mona x Supercars - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/porsche-taycan-cross-turismo-cd97c516c0eb411789e7bb2bcd28622b",
+      "author": "Mona x Supercars",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "renault-captur",
+      "name": "Renault Captur",
+      "make": "Renault",
+      "match": [
+        "captur"
+      ],
+      "bodyType": 2,
+      "file": "models/renault-captur.glb",
+      "sizeBytes": 929424,
+      "sha256": "3949f56410bba667f1358eb9be472033fb667d2a8fa54f791f8619dab875a2ab",
+      "credit": "\"2025 Renault Captur\" por tonielpro520 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2025-renault-captur-3fe3f58932cf46bd8cfb4437187b287f",
+      "author": "tonielpro520",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "renault-clio",
+      "name": "Renault Clio",
+      "make": "Renault",
+      "match": [
+        "clio"
+      ],
+      "bodyType": 0,
+      "file": "models/renault-clio.glb",
+      "sizeBytes": 766748,
+      "sha256": "71bdc10f3f216b322725880421b045defd087433cc566d20a89c9796e2f87a2c",
+      "credit": "\"2006 Renault Symbol - Clio Sedán - Thalia\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2006-renault-symbol-clio-sedan-thalia-019225ce59964771902ada64fdf0d89b",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
       "id": "renault-duster",
       "name": "Renault Duster",
       "make": "Renault",
@@ -562,6 +2500,23 @@
       "credit": "\"2011 Dacia (Renault) Duster\" por razor24 - CC Attribution",
       "source": "https://sketchfab.com/3d-models/2011-dacia-renault-duster-30bc2e09de66426bb67be72c95fa2476",
       "author": "razor24",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "renault-fluence",
+      "name": "Renault Fluence",
+      "make": "Renault",
+      "match": [
+        "fluence"
+      ],
+      "bodyType": 1,
+      "file": "models/renault-fluence.glb",
+      "sizeBytes": 909908,
+      "sha256": "9a302cf29e0619cf56cde96a240ff84c83bbe347733098782d5cf0251b05b612",
+      "credit": "\"Renault Fluence\" por Nieve5677 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/renault-fluence-473adbb15922457bb9fa247bc89c4cb9",
+      "author": "Nieve5677",
       "license": "CC Attribution",
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
@@ -596,6 +2551,278 @@
       "credit": "\"Renault Logan 2004\" por Denis Petrushin - CC Attribution",
       "source": "https://sketchfab.com/3d-models/renault-logan-2004-e4f9463f6e004b90bb977d12f6375b9c",
       "author": "Denis Petrushin",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "renault-master",
+      "name": "Renault Master",
+      "make": "Renault",
+      "match": [
+        "master"
+      ],
+      "bodyType": 2,
+      "file": "models/renault-master.glb",
+      "sizeBytes": 906764,
+      "sha256": "4e0f4f575244dfcecd6b5413116986734131401cc55ff81838d28880b1bce3f9",
+      "credit": "\"Renault Master Panel Van\" por Nieve5677 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/renault-master-panel-van-b2148d8984144f1a8879ca4352bfccc9",
+      "author": "Nieve5677",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "renault-megane",
+      "name": "Renault Megane",
+      "make": "Renault",
+      "match": [
+        "megane"
+      ],
+      "bodyType": 0,
+      "file": "models/renault-megane.glb",
+      "sizeBytes": 445468,
+      "sha256": "bbe0b1473b6556d8d39b0205b881893ba080d01feb13a7cc3940acc7c96d7ddc",
+      "credit": "\"2010 Renault Megane RS 250 Cup\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2010-renault-megane-rs-250-cup-9b354d3413c64215a3c576cc6ffb3ca3",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "renault-sandero",
+      "name": "Renault Sandero",
+      "make": "Renault",
+      "match": [
+        "sandero"
+      ],
+      "bodyType": 0,
+      "file": "models/renault-sandero.glb",
+      "sizeBytes": 426392,
+      "sha256": "15df1846814d0f225902a02cfd821cc9f84e3a62609c216e5412b285d757bd4e",
+      "credit": "\"2000 Dacia Sandero\" por tonielpro520 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2000-dacia-sandero-313c05fa917f451eae848dd361404a85",
+      "author": "tonielpro520",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "vw-gol",
+      "name": "Volkswagen Gol",
+      "make": "Volkswagen",
+      "match": [
+        "gol"
+      ],
+      "bodyType": 0,
+      "file": "models/vw-gol.glb",
+      "sizeBytes": 1221892,
+      "sha256": "f6dde50f0ae8fad5fc31487548b45ffa705ad26e821a144246b245f63277b853",
+      "credit": "\"Volkswagen Gol\" por marcianozx - CC Attribution-NonCommercial",
+      "source": "https://sketchfab.com/3d-models/volkswagen-gol-156c3f4dd90146b7914df1ce33046420",
+      "author": "marcianozx",
+      "license": "CC Attribution-NonCommercial",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "vw-golf",
+      "name": "Volkswagen Golf",
+      "make": "Volkswagen",
+      "match": [
+        "golf"
+      ],
+      "bodyType": 0,
+      "file": "models/vw-golf.glb",
+      "sizeBytes": 1187768,
+      "sha256": "9a08a2006b4e70b788ef01d1491c98b2345356f918b75a94106cd409d434fd15",
+      "credit": "\"Volkswagen Golf mk1 [Tuning]\" por Black Snow - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/volkswagen-golf-mk1-tuning-191d4905f1274cee8539a39a0a672fd9",
+      "author": "Black Snow",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "vw-jetta",
+      "name": "Volkswagen Jetta",
+      "make": "Volkswagen",
+      "match": [
+        "jetta"
+      ],
+      "bodyType": 1,
+      "file": "models/vw-jetta.glb",
+      "sizeBytes": 2092704,
+      "sha256": "5f155ba3d43c9322de3604dc74b56fd8ec8b6e4556972c01d9890e3bf63dd6b6",
+      "credit": "\"2019 Volkswagen Jetta\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2019-volkswagen-jetta-c9031d4501f74639a2552539fd2dba36",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "vw-nivus",
+      "name": "Volkswagen Nivus",
+      "make": "Volkswagen",
+      "match": [
+        "nivus"
+      ],
+      "bodyType": 2,
+      "file": "models/vw-nivus.glb",
+      "sizeBytes": 754364,
+      "sha256": "66a931ad23c35507b1321c8cc3450c4f4e8aed7b6054b5573e1ba2c8e28c2f6c",
+      "credit": "\"2021 Volkswagen Nivus\" por BloxBloger - CC Attribution-NonCommercial",
+      "source": "https://sketchfab.com/3d-models/2021-volkswagen-nivus-94b387f3964f41f3a5394962127c4515",
+      "author": "BloxBloger",
+      "license": "CC Attribution-NonCommercial",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "vw-passat",
+      "name": "Volkswagen Passat",
+      "make": "Volkswagen",
+      "match": [
+        "passat"
+      ],
+      "bodyType": 1,
+      "file": "models/vw-passat.glb",
+      "sizeBytes": 1733384,
+      "sha256": "3bd5d341aa6966166ae8a8dff1a5b8f43d15e20e84164792da618012db4bf678",
+      "credit": "\"2019 Volkswagen Passat 2.0 tsi\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2019-volkswagen-passat-20-tsi-29e59c86cd6049cdbeb97680e7db3a36",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "vw-tiguan",
+      "name": "Volkswagen Tiguan",
+      "make": "Volkswagen",
+      "match": [
+        "tiguan"
+      ],
+      "bodyType": 2,
+      "file": "models/vw-tiguan.glb",
+      "sizeBytes": 1550100,
+      "sha256": "5a209383f2e217a5888dd1a7472d0a86257fc6fbf837503fb2f7615dec087ebb",
+      "credit": "\"2024 Volkswagen Tiguan L Pro 380TSI 4WD R-line\" por Ddiaz Design - CC Attribution-NonCommercial-ShareAlike",
+      "source": "https://sketchfab.com/3d-models/2024-volkswagen-tiguan-l-pro-380tsi-4wd-r-line-0703b26f5c6446dabf1ab3caecce586f",
+      "author": "Ddiaz Design",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "vw-touareg",
+      "name": "Volkswagen Touareg",
+      "make": "Volkswagen",
+      "match": [
+        "touareg"
+      ],
+      "bodyType": 2,
+      "file": "models/vw-touareg.glb",
+      "sizeBytes": 818032,
+      "sha256": "aa743d901d2de26fb11095bcae7038d4dfa2cf415f265a5747f03673484b9330",
+      "credit": "\"2024 Volkswagen Touareg R eHybrid\" por BloxBloger - CC Attribution-NonCommercial",
+      "source": "https://sketchfab.com/3d-models/2024-volkswagen-touareg-r-ehybrid-b5a96219b5644c6994695a12007fb41e",
+      "author": "BloxBloger",
+      "license": "CC Attribution-NonCommercial",
+      "licenseUrl": "http://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "vw-virtus",
+      "name": "Volkswagen Virtus",
+      "make": "Volkswagen",
+      "match": [
+        "virtus"
+      ],
+      "bodyType": 1,
+      "file": "models/vw-virtus.glb",
+      "sizeBytes": 2778976,
+      "sha256": "eeb566c7c1a393b883feb6e9ae3852153c55aec1e939bd35a2e5c935c531b88c",
+      "credit": "\"2022 Volkswagen Virtus GT\" por BHP3D - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2022-volkswagen-virtus-gt-3955e5c050f843398b49b2b21ab2f232",
+      "author": "BHP3D",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "volvo-s90",
+      "name": "Volvo S90",
+      "make": "Volvo",
+      "match": [
+        "s90"
+      ],
+      "bodyType": 1,
+      "file": "models/volvo-s90.glb",
+      "sizeBytes": 1067640,
+      "sha256": "b5f034d25d7579606e4feeeb956947e94f2889c70a83fae7aff1e0ebb3bcdd6d",
+      "credit": "\"Volvo S90\" por シRuletăシ - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/volvo-s90-5c178cf6696a4a02a0f550db7934d127",
+      "author": "シRuletăシ",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "volvo-v40",
+      "name": "Volvo V40",
+      "make": "Volvo",
+      "match": [
+        "v40"
+      ],
+      "bodyType": 0,
+      "file": "models/volvo-v40.glb",
+      "sizeBytes": 1015136,
+      "sha256": "71f1159f6b69cc4991e331d1f944cb68a27e83f1a0d98886e7380a05bca349d4",
+      "credit": "\"2018 Volvo V40\" por tonielpro520 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2018-volvo-v40-299852c2ebde4209a4007dbf2e2165e3",
+      "author": "tonielpro520",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "volvo-xc40",
+      "name": "Volvo XC40",
+      "make": "Volvo",
+      "match": [
+        "xc40"
+      ],
+      "bodyType": 2,
+      "file": "models/volvo-xc40.glb",
+      "sizeBytes": 1671960,
+      "sha256": "e05e24f100168d03c133086f94aa6b94bd7bb6b256c08846ab2a88d114880392",
+      "credit": "\"Volvo XC40 Recharge 2020\" por Nieve5677 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/volvo-xc40-recharge-2020-2a80dae5c1804d25bdca7d36a988f59b",
+      "author": "Nieve5677",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "volvo-xc60",
+      "name": "Volvo XC60",
+      "make": "Volvo",
+      "match": [
+        "xc60"
+      ],
+      "bodyType": 2,
+      "file": "models/volvo-xc60.glb",
+      "sizeBytes": 1754548,
+      "sha256": "827b697e10e0d9b0173f7a535dbe06651e24a3b027206bce9b44967fb874752e",
+      "credit": "\"Volvo XC60\" por Nieve5677 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/volvo-xc60-eb8ce77c64c04339983cdf30593abca3",
+      "author": "Nieve5677",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "volvo-xc90",
+      "name": "Volvo XC90",
+      "make": "Volvo",
+      "match": [
+        "xc90"
+      ],
+      "bodyType": 2,
+      "file": "models/volvo-xc90.glb",
+      "sizeBytes": 955680,
+      "sha256": "bfa81b36027a7ccfc822384f350a2557cf82c597e2bf70a98f2f52131dd1442a",
+      "credit": "\"Volvo XC90\" por Nieve5677 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/volvo-xc90-8135a6c9c9344079bfaefc9d747e2ceb",
+      "author": "Nieve5677",
       "license": "CC Attribution",
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
