@@ -2,6 +2,177 @@
   "version": 1,
   "models": [
     {
+      "id": "gm-astra",
+      "name": "Chevrolet Astra",
+      "make": "Chevrolet",
+      "match": [
+        "astra"
+      ],
+      "bodyType": 0,
+      "file": "models/gm-astra.glb",
+      "sizeBytes": 1379496,
+      "sha256": "541deda78c9a9b7adf252b2f8fde142cba5c8c51d12e2d12229842fba46e618e",
+      "credit": "\"Opel Astra Bertone G 1998-2013\" por Merc_TV - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/opel-astra-bertone-g-1998-2013-4935752f09fd4f6b915cb12f0d3340aa",
+      "author": "Merc_TV",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gm-celta",
+      "name": "Chevrolet Celta",
+      "make": "Chevrolet",
+      "match": [
+        "celta"
+      ],
+      "bodyType": 0,
+      "file": "models/gm-celta.glb",
+      "sizeBytes": 82852,
+      "sha256": "a22b58ca0d0debedeb4f35ffd62d78240bf438273e2ce43f6d9d62051bc38680",
+      "credit": "\"low poly celta\" por RATODDY - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/low-poly-celta-e6ed28ade18247b6957010933ce518e0",
+      "author": "RATODDY",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gm-chevette",
+      "name": "Chevrolet Chevette",
+      "make": "Chevrolet",
+      "match": [
+        "chevette"
+      ],
+      "bodyType": 1,
+      "file": "models/gm-chevette.glb",
+      "sizeBytes": 982916,
+      "sha256": "26aaf0074cd0899d4284afca8b634f38ba8ffb9725033cd6c543a4da82d26304",
+      "credit": "\"Chevrolet Chevette sl 76\" por Laerte.Hubaleque - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/chevrolet-chevette-sl-76-2322139894c545b6838000f08d853662",
+      "author": "Laerte.Hubaleque",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gm-corsa",
+      "name": "Chevrolet Corsa Sedan",
+      "make": "Chevrolet",
+      "match": [
+        "corsa"
+      ],
+      "bodyType": 1,
+      "file": "models/gm-corsa.glb",
+      "sizeBytes": 358684,
+      "sha256": "e08956454258deed0dc9c19a3720a60d6d4baa3084389b5113404b75a776652a",
+      "credit": "\"Chevrolet Corsa Sedan 2010 FidwixGamer\" por FidwixGamer - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/chevrolet-corsa-sedan-2010-fidwixgamer-f1b5b562ca874643b98dc81645091ceb",
+      "author": "FidwixGamer",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gm-kadett",
+      "name": "Chevrolet Kadett",
+      "make": "Chevrolet",
+      "match": [
+        "kadett"
+      ],
+      "bodyType": 0,
+      "file": "models/gm-kadett.glb",
+      "sizeBytes": 672600,
+      "sha256": "8e7e0e208b6e4430ec5627a415b3e4868cd03569397bbe307193bb629e30e17d",
+      "credit": "\"CHEVROLET KADETT BRASILEIRO\" por denermahlke - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/chevrolet-kadett-brasileiro-e551d92e5dd146cbb9a89a1237e88763",
+      "author": "denermahlke",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gm-monza",
+      "name": "Chevrolet Monza",
+      "make": "Chevrolet",
+      "match": [
+        "monza"
+      ],
+      "bodyType": 1,
+      "file": "models/gm-monza.glb",
+      "sizeBytes": 115636,
+      "sha256": "134f516f7b495e924247d13068353ee29c8d3b0dd755b2377cda717a51728c19",
+      "credit": "\"Monza SLE 84 Low Poly\" por lael.eugenio - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/monza-sle-84-low-poly-c3550105f903498eb005510e661f97ef",
+      "author": "lael.eugenio",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gm-onix",
+      "name": "Chevrolet Onix",
+      "make": "Chevrolet",
+      "match": [
+        "onix"
+      ],
+      "bodyType": 0,
+      "file": "models/gm-onix.glb",
+      "sizeBytes": 960440,
+      "sha256": "6daa26e4de19b3a6226d00776f044bac9db7477f897fe7bde6b22187cfeb8308",
+      "credit": "\"chevrolet onix\" por uzb_rx7 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/chevrolet-onix-bfd798c2695847b28ab681d42abc7056",
+      "author": "uzb_rx7",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gm-s10",
+      "name": "Chevrolet S10",
+      "make": "Chevrolet",
+      "match": [
+        "s10",
+        "s-10"
+      ],
+      "bodyType": 3,
+      "file": "models/gm-s10.glb",
+      "sizeBytes": 356676,
+      "sha256": "6baa4bed9ca4f3d86b4e661229f6a2f45df05fd7c15902b5d8beb13c21473239",
+      "credit": "\"Chevrolet S10\" por David_Holiday - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/chevrolet-s10-5e77a057585d47309d2605934197669f",
+      "author": "David_Holiday",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gm-spin",
+      "name": "Chevrolet Spin",
+      "make": "Chevrolet",
+      "match": [
+        "spin"
+      ],
+      "bodyType": 2,
+      "file": "models/gm-spin.glb",
+      "sizeBytes": 666452,
+      "sha256": "5d00911729726faac79047453dd224524735eeec17d1f455d16cc457c6c8ce4f",
+      "credit": "\"Chevrolet Spin\" por Nieve5677 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/chevrolet-spin-744aa5e8ca3848b4a0060c2dfe6c3d7b",
+      "author": "Nieve5677",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "citroen-c3",
+      "name": "Citroën C3",
+      "make": "Citroën",
+      "match": [
+        "c3"
+      ],
+      "bodyType": 0,
+      "file": "models/citroen-c3.glb",
+      "sizeBytes": 1248716,
+      "sha256": "6a5410f034abc8c973e3fb6ef74800eec05fa666d861795f7b37e784bbf60e15",
+      "credit": "\"2015 Citroën C3\" por tonielpro520 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2015-citroen-c3-0761dead5baf4775ac929ec0bf4c8708",
+      "author": "tonielpro520",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
       "id": "fiat-147",
       "name": "Fiat 147",
       "make": "Fiat",
@@ -120,6 +291,74 @@
       "origName": "Fiat Uno 2001"
     },
     {
+      "id": "ford-corcel",
+      "name": "Ford Corcel II",
+      "make": "Ford",
+      "match": [
+        "corcel"
+      ],
+      "bodyType": 1,
+      "file": "models/ford-corcel.glb",
+      "sizeBytes": 156944,
+      "sha256": "56fd5cb3897bc6e99ad78a39ff9e26b92966b88675351044b6c3f0d414821c37",
+      "credit": "\"Ford Corcel II\" por Nieve5677 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/ford-corcel-ii-68ebd70c5c8b4d0bb4f613343a926361",
+      "author": "Nieve5677",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "ford-ecosport",
+      "name": "Ford EcoSport",
+      "make": "Ford",
+      "match": [
+        "ecosport"
+      ],
+      "bodyType": 2,
+      "file": "models/ford-ecosport.glb",
+      "sizeBytes": 376256,
+      "sha256": "107ec40810dc735dd57158144180a01a6db9d0e711dfef3dd63516546dbbf822",
+      "credit": "\"Ford Ecosport\" por BHP3D - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/ford-ecosport-3f06f5bc72274089b06e4bc838ea4223",
+      "author": "BHP3D",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "ford-escort",
+      "name": "Ford Escort XR3",
+      "make": "Ford",
+      "match": [
+        "escort"
+      ],
+      "bodyType": 0,
+      "file": "models/ford-escort.glb",
+      "sizeBytes": 296640,
+      "sha256": "5436e29fad5dc56eeda0e05e3fa97f1d5cb52ddaa311ea0e539edd469d59124f",
+      "credit": "\"1986 Ford Escort XR3\" por Ezo - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/1986-ford-escort-xr3-69eb711566834234b5dfbde3c6d4ee0a",
+      "author": "Ezo",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "ford-ka",
+      "name": "Ford Ka",
+      "make": "Ford",
+      "match": [
+        "ford ka"
+      ],
+      "bodyType": 0,
+      "file": "models/ford-ka.glb",
+      "sizeBytes": 256664,
+      "sha256": "b6435f48ed012ae4078bcdef665551b716a408d42d2dd5ea311d31bfd62c1520",
+      "credit": "\"2011 Ford Ka\" por Nieve5677 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2011-ford-ka-475b693b940d47de9cd24a95da6f7b73",
+      "author": "Nieve5677",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
       "id": "ford-ranger",
       "name": "Ford Ranger",
       "make": "Ford",
@@ -133,6 +372,40 @@
       "credit": "\"Ford Ranger Offroad\" por CursedCrown - CC Attribution",
       "source": "https://sketchfab.com/3d-models/ford-ranger-offroad-7c94a52bf2f14060bd054f51f7b06d19",
       "author": "CursedCrown",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "honda-civic",
+      "name": "Honda Civic",
+      "make": "Honda",
+      "match": [
+        "civic"
+      ],
+      "bodyType": 0,
+      "file": "models/honda-civic.glb",
+      "sizeBytes": 781688,
+      "sha256": "d6d91e7660381b25e20c04359396ab59d0ae7047b0c1ea095e249c8faaa7da0a",
+      "credit": "\"Honda Civic Type R -98 (Free Asset)\" por tiedtke - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/honda-civic-type-r-98-free-asset-b9604dd71c6546ec842702682019492a",
+      "author": "tiedtke",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "honda-fit",
+      "name": "Honda Fit",
+      "make": "Honda",
+      "match": [
+        "honda fit"
+      ],
+      "bodyType": 0,
+      "file": "models/honda-fit.glb",
+      "sizeBytes": 760428,
+      "sha256": "15451a147cd44593d4f502b68bea9612054dbcc8cdaa37b0e912131d5339ab23",
+      "credit": "\"2020 Honda Fit Hybrid\" por Nieve5677 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2020-honda-fit-hybrid-974385e940e84fd6bf47ca04c2e69313",
+      "author": "Nieve5677",
       "license": "CC Attribution",
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
@@ -188,6 +461,43 @@
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
     {
+      "id": "mitsubishi-l200",
+      "name": "Mitsubishi L200",
+      "make": "Mitsubishi",
+      "match": [
+        "l200",
+        "l-200",
+        "triton"
+      ],
+      "bodyType": 3,
+      "file": "models/mitsubishi-l200.glb",
+      "sizeBytes": 147940,
+      "sha256": "ee06d8d6817553c342edfd95d7cda71d2c1123b6dabd87f57900ac91dbf703a9",
+      "credit": "\"Mitsubishi L200\" por David_Holiday - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/mitsubishi-l200-372e50454f3246239a5a1551f839f862",
+      "author": "David_Holiday",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "nissan-frontier",
+      "name": "Nissan Frontier",
+      "make": "Nissan",
+      "match": [
+        "frontier",
+        "navara"
+      ],
+      "bodyType": 3,
+      "file": "models/nissan-frontier.glb",
+      "sizeBytes": 591148,
+      "sha256": "01a9a008d12c3d7b7b3a6fceab11f6e4ed60125992642d01f3470cd26010d791",
+      "credit": "\"Nissan Frontier/Navara\" por David_Holiday - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/nissan-frontiernavara-144b72c190b54463a29e0fe0075824fa",
+      "author": "David_Holiday",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
       "id": "nissan-versa",
       "name": "Nissan Versa",
       "make": "Nissan",
@@ -201,6 +511,40 @@
       "credit": "\"[FREE] Nissan Versa 1.8 SL 2010\" por Velrifea - CC Attribution",
       "source": "https://sketchfab.com/3d-models/free-nissan-versa-18-sl-2010-3745e5e9b3ef4bacb1a9476b5f15c2c6",
       "author": "Velrifea",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "peugeot-206",
+      "name": "Peugeot 206",
+      "make": "Peugeot",
+      "match": [
+        "206"
+      ],
+      "bodyType": 0,
+      "file": "models/peugeot-206.glb",
+      "sizeBytes": 639452,
+      "sha256": "3980c6cfd74bfe0cdcb61717e3bb8f608ffd3d5fd249ecbd2a7c7a2d020734ec",
+      "credit": "\"Peugeot 206\" por Alvier - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/peugeot-206-dc25a117378545e7a804c8594aa86938",
+      "author": "Alvier",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "peugeot-208",
+      "name": "Peugeot 208",
+      "make": "Peugeot",
+      "match": [
+        "208"
+      ],
+      "bodyType": 0,
+      "file": "models/peugeot-208.glb",
+      "sizeBytes": 259136,
+      "sha256": "4702871e88196d4a602b29ab8e5b9049ca015661be99426bcb976819213304c5",
+      "credit": "\"peugeot 208 low poly\" por muha692 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/peugeot-208-low-poly-1acd0a4c70ea47888040f0c2cda3f408",
+      "author": "muha692",
       "license": "CC Attribution",
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
@@ -252,6 +596,23 @@
       "credit": "\"Renault Logan 2004\" por Denis Petrushin - CC Attribution",
       "source": "https://sketchfab.com/3d-models/renault-logan-2004-e4f9463f6e004b90bb977d12f6375b9c",
       "author": "Denis Petrushin",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "vw-amarok",
+      "name": "VW Amarok",
+      "make": "Volkswagen",
+      "match": [
+        "amarok"
+      ],
+      "bodyType": 3,
+      "file": "models/vw-amarok.glb",
+      "sizeBytes": 1578744,
+      "sha256": "aa21620b93e31348726ebaecc6df69ed09d52a6099880cd48d9ab89adac53f41",
+      "credit": "\"2017_volkswagen_amarok_v6\" por 007 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2017-volkswagen-amarok-v6-aaad6346e4ef4c8e84102045018053c1",
+      "author": "007",
       "license": "CC Attribution",
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
@@ -355,6 +716,43 @@
       "credit": "\"Volkswagen Saveiro\" por Mona x Supercars - CC Attribution",
       "source": "https://sketchfab.com/3d-models/volkswagen-saveiro-2830cd9a0fab4d7db1102ca5b3d96580",
       "author": "Mona x Supercars",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "vw-t-cross",
+      "name": "VW T-Cross",
+      "make": "Volkswagen",
+      "match": [
+        "t-cross",
+        "tcross"
+      ],
+      "bodyType": 2,
+      "file": "models/vw-t-cross.glb",
+      "sizeBytes": 1639796,
+      "sha256": "2411cc2a17e7f9f10f72544777efb88917b3f7dfc5e286fb7b2c144ad19da49b",
+      "credit": "\"2021_volkswagen_t-cross_280_tsi\" por 007 - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/2021-volkswagen-t-cross-280-tsi-e41ebac851714c9bb8fa657c993c1256",
+      "author": "007",
+      "license": "CC Attribution",
+      "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "vw-up",
+      "name": "VW up!",
+      "make": "Volkswagen",
+      "match": [
+        "up!",
+        "volkswagen up",
+        "vw up"
+      ],
+      "bodyType": 0,
+      "file": "models/vw-up.glb",
+      "sizeBytes": 541408,
+      "sha256": "98dd9066b2b3d600e2e7644d0ead0a49f664ed5898902d0df12d41a7fbfc0dcc",
+      "credit": "\"VolksWagen UP!\" por esprit3d.website - CC Attribution",
+      "source": "https://sketchfab.com/3d-models/volkswagen-up-65d0be2f60fe49e6bb7a016efc8e5cb3",
+      "author": "esprit3d.website",
       "license": "CC Attribution",
       "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
     },
