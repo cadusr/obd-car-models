@@ -25,8 +25,8 @@
                                  ],
                        "bodyType":  0,
                        "file":  "models/fiat-uno-mille.glb",
-                       "sizeBytes":  591436,
-                       "sha256":  "242bb7ceda27d35f072aa75a6e26dbb171d51e0a28ea6223e33d5c6eafdbdf15",
+                       "sizeBytes":  591416,
+                       "sha256":  "28ac243325668c15935768be9c2538e406453b0066b9cb19c149c9ff193e869a",
                        "credit":  "\"Fiat Uno 2001\" por B.M.A (sketchfab.com/3d-models/cf685e42e7b54f348f6d5c145f1175dc) - CC BY 4.0. Convertido para GLB, texturas reduzidas, Draco."
                    }
                ]
