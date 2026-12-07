@@ -1,16 +1,33 @@
 {
-  "version": 1,
-  "models": [
-    {
-      "id": "fiat-fastback",
-      "name": "Fiat Fastback",
-      "make": "Fiat",
-      "match": ["fastback"],
-      "bodyType": 2,
-      "file": "models/fiat-fastback.glb",
-      "sizeBytes": 3574280,
-      "sha256": "6e4fe23ebcdca13df0acbaef6fe135f20d32541a1f7ef633c833b1926238b808",
-      "credit": "Modelo trazido por Lucas Veras (branch fix/swift6-refuel-submit). Licença a confirmar."
-    }
-  ]
+    "version":  1,
+    "models":  [
+                   {
+                       "id":  "fiat-fastback",
+                       "name":  "Fiat Fastback",
+                       "make":  "Fiat",
+                       "match":  [
+                                     "fastback"
+                                 ],
+                       "bodyType":  2,
+                       "file":  "models/fiat-fastback.glb",
+                       "sizeBytes":  3574280,
+                       "sha256":  "6e4fe23ebcdca13df0acbaef6fe135f20d32541a1f7ef633c833b1926238b808",
+                       "credit":  "Modelo trazido por Lucas Veras (branch fix/swift6-refuel-submit). LicenÃ§a a confirmar."
+                   },
+                   {
+                       "id":  "fiat-uno-mille",
+                       "name":  "Fiat Uno Mille",
+                       "make":  "Fiat",
+                       "match":  [
+                                     "uno",
+                                     "mille",
+                                     "uno way"
+                                 ],
+                       "bodyType":  0,
+                       "file":  "models/fiat-uno-mille.glb",
+                       "sizeBytes":  591436,
+                       "sha256":  "242bb7ceda27d35f072aa75a6e26dbb171d51e0a28ea6223e33d5c6eafdbdf15",
+                       "credit":  "\"Fiat Uno 2001\" por B.M.A (sketchfab.com/3d-models/cf685e42e7b54f348f6d5c145f1175dc) - CC BY 4.0. Convertido para GLB, texturas reduzidas, Draco."
+                   }
+               ]
 }
