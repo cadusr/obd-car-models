@@ -1,23 +1,23 @@
 # obd-car-models
 
-Banco pÃºblico de modelos 3D de carros (foco no mercado brasileiro) usado pelo app **OBD**
-na tela *Meu carro em 3D*. O app lÃª `catalog.json`, identifica o carro conectado (campo
-`match`), pergunta ao usuÃ¡rio se acertou, mostra o tamanho e baixa o `.glb`.
+Banco público de modelos 3D de carros (foco no mercado brasileiro) usado pelo app **OBD**
+na tela *Meu carro em 3D*. O app lê `catalog.json`, identifica o carro conectado (campo
+`match`), pergunta ao usuário se acertou, mostra o tamanho e baixa o `.glb`.
 
-**VersÃ£o do app:** cada `models/*.glb` Ã© uma cÃ³pia **convertida e otimizada para celular**
-(geometria simplificada para no mÃ¡ximo ~150 mil triÃ¢ngulos, compressÃ£o Draco, texturas
-JPEG 1024 px, materiais opacos corrigidos). O original de alta qualidade estÃ¡ no link do autor.
+**Versão do app:** cada `models/*.glb` é uma cópia **convertida e otimizada para celular**
+(geometria simplificada para no máximo ~150 mil triângulos, compressão Draco, texturas
+JPEG 1024 px, materiais opacos corrigidos). O original de alta qualidade está no link do autor.
 
-## CrÃ©ditos e licenÃ§as
+## Créditos e licenças
 
-Todos os modelos sÃ£o de terceiros e usados conforme a licenÃ§a indicada (CC BY / CC BY-SA /
-CC0 permitem redistribuir com atribuiÃ§Ã£o; a versÃ£o aqui Ã© uma adaptaÃ§Ã£o). Para baixar o
-**original**, abra o link da coluna "Original" (Sketchfab, botÃ£o *Download 3D Model*).
+Todos os modelos são de terceiros e usados conforme a licença indicada (CC BY / CC BY-SA /
+CC0 permitem redistribuir com atribuição; a versão aqui é uma adaptação). Para baixar o
+**original**, abra o link da coluna "Original" (Sketchfab, botão *Download 3D Model*).
 
-| Carro | Autor | LicenÃ§a | Original | VersÃ£o do app |
+| Carro | Autor | Licença | Original | Versão do app |
 |---|---|---|---|---|
 | Fiat 147 | lael.eugenio | [CC Attribution](http://creativecommons.org/licenses/by/4.0/) | [Fiat_147](https://sketchfab.com/3d-models/fiat-147-6c643d284d144dcb8db46ab11285ec0b) | [0,4 MB](models/fiat-147.glb) |
-| Fiat Fastback | â€” | a confirmar | â€” | [3,4 MB](models/fiat-fastback.glb) |
+| Fiat Fastback | — | a confirmar | — | [3,4 MB](models/fiat-fastback.glb) |
 | Fiat Idea | Merc_TV | [CC Attribution](http://creativecommons.org/licenses/by/4.0/) | [Fiat idea 2005](https://sketchfab.com/3d-models/fiat-idea-2005-f93281a96ac44583822d011a31bf8884) | [0,2 MB](models/fiat-idea.glb) |
 | Fiat Marea Weekend | Merc_TV | [CC Attribution](http://creativecommons.org/licenses/by/4.0/) | [Fiat Marea Weekend 1996-2007](https://sketchfab.com/3d-models/fiat-marea-weekend-1996-2007-ba7f8b6a69524683a5fc1f8711bc3413) | [1,1 MB](models/fiat-marea.glb) |
 | Fiat Palio | Fall0X | [CC Attribution](http://creativecommons.org/licenses/by/4.0/) | [Fiat Palio 1997](https://sketchfab.com/3d-models/fiat-palio-1997-8a3e71d4b4234110b59b09ef663e9448) | [0,2 MB](models/fiat-palio.glb) |
@@ -40,7 +40,7 @@ CC0 permitem redistribuir com atribuiÃ§Ã£o; a versÃ£o aqui Ã© uma adapta
 | VW Voyage | lael.eugenio | [CC Attribution](http://creativecommons.org/licenses/by/4.0/) | [Voyage GL 1.8](https://sketchfab.com/3d-models/voyage-gl-18-d5527fb1aff24ba0bc785370ffb14fba) | [1,1 MB](models/vw-voyage.glb) |
 
 ## Adicionar um carro
-1. SÃ³ use modelos com licenÃ§a CC BY, CC BY-SA ou CC0 (nada de NonCommercial, NoDerivatives ou "Standard").
+1. Só use modelos com licença CC BY, CC BY-SA ou CC0 (nada de NonCommercial, NoDerivatives ou "Standard").
 2. Comprimir: `npx @gltf-transform/cli optimize original.glb models/<id>.glb --compress draco`.
-3. Acrescentar a entrada em `catalog.json` com `sizeBytes`, `sha256` e os crÃ©ditos.
-   `bodyType`: 0 hatch, 1 sedÃ£, 2 SUV/van, 3 picape.
+3. Acrescentar a entrada em `catalog.json` com `sizeBytes`, `sha256` e os créditos.
+   `bodyType`: 0 hatch, 1 sedã, 2 SUV/van, 3 picape.
